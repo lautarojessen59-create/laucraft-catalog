@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-12T03:29:38Z",
+  "updated_at": "2026-12-12T03:42:58Z",
   "items": [
     {
       "id": "hola-mundo",
@@ -44,21 +44,21 @@
     {
       "id": "app-actualizable",
       "name": "App Actualizable",
-      "description": "Herramienta de prueba que ya tiene una versión nueva publicada.",
+      "description": "Herramienta de prueba para comprobar el aviso y la instalación de actualizaciones.",
       "icon": null,
       "category": "herramienta",
-      "version": "1.1.0",
-      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/app-actualizable-v1.1.0/app-actualizable-1.1.0.zip",
-      "sha256": "c45f49c812d21433e9ba1c26a91652ec05a92b5e2279230feef4e87b7e33823a",
+      "version": "1.2.0",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/app-actualizable-v1.2.0/app-actualizable-1.2.0.zip",
+      "sha256": "6c7d82e6f7741506964686f7bd4fe8a57eb74b5a3165312dc31e3c891c376b5b",
       "install_type": "zip",
       "launch": "AppActualizable.bat",
       "requirements": [
         "Windows 10 u 11"
       ],
-      "changelog": "- Corrige el cierre inesperado.\n- Agrega un parámetro de ejemplo.",
+      "changelog": "- Agrega NOVEDADES.txt.\n- Actualiza el mensaje de la ventana a la versión 1.2.0.",
       "author": "Equipo Laucraft",
-      "size": 341,
-      "updated_at": "2026-12-12T03:29:30Z"
+      "size": 587,
+      "updated_at": "2026-12-12T03:42:58Z"
     },
     {
       "id": "config-equipo",
