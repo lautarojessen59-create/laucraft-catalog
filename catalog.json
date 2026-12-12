@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-12T18:48:19Z",
+  "updated_at": "2026-12-12T18:48:33Z",
   "items": [
     {
       "id": "hola-mundo",
@@ -123,6 +123,28 @@
       "scripts": [
         "instalar.cmd"
       ]
+    },
+    {
+      "id": "opencode-zen-proxy",
+      "name": "OpenCode Zen Proxy",
+      "description": "Proxy local compatible con OpenAI y Anthropic que expone los modelos gratuitos de OpenCode Zen a otros agentes y rota la salida de Cloudflare WARP cuando la cuota por IP se agota.",
+      "icon": null,
+      "category": "herramienta",
+      "version": "1.0.0",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/opencode-zen-proxy-v1.0.0/opencode-zen-proxy-1.0.0.zip",
+      "sha256": "021218a8a2b00f8ee58ab04bbcd5896ed7f2f14d8f258d244e3ae1bc6b49635b",
+      "install_type": "zip",
+      "launch": "INICIAR_PROXY.bat",
+      "requirements": [
+        "Windows 10 u 11",
+        "Node.js 20 o superior",
+        "Cloudflare WARP instalado",
+        "Una clave de licencia de WARP (se pide al abrir)"
+      ],
+      "changelog": "- Primera versión publicada en Laucraft.\n- El paquete no incluye claves: se piden en el primer arranque y quedan solo en la carpeta instalada.",
+      "author": "Lautaro",
+      "size": 96749,
+      "updated_at": "2026-12-12T18:48:33Z"
     }
   ]
 }
