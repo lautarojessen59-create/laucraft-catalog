@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-12T03:28:13Z",
+  "updated_at": "2026-12-12T03:29:22Z",
   "items": [
     {
       "id": "hola-mundo",
@@ -21,6 +21,25 @@
       "author": "Equipo Laucraft",
       "size": 591,
       "updated_at": "2026-12-12T03:28:13Z"
+    },
+    {
+      "id": "mod-ejemplo",
+      "name": "Mod Ejemplo",
+      "description": "Mod de muestra con archivos de configuración y una guía corta.",
+      "icon": null,
+      "category": "mod",
+      "version": "1.0.0",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/mod-ejemplo-v1.0.0/mod-ejemplo-1.0.0.zip",
+      "sha256": "2b617f1ce6e0e167fe945aba7c4a0e972fd48423354c66d1169108d544def7d9",
+      "install_type": "zip",
+      "launch": null,
+      "requirements": [
+        "El juego base instalado"
+      ],
+      "changelog": "- Agrega una configuración de ejemplo.\n- Incluye LEEME.txt con instrucciones.",
+      "author": "Equipo Laucraft",
+      "size": 696,
+      "updated_at": "2026-12-12T03:29:22Z"
     }
   ]
 }
