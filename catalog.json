@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-12T03:29:30Z",
+  "updated_at": "2026-12-12T03:29:38Z",
   "items": [
     {
       "id": "hola-mundo",
@@ -59,6 +59,23 @@
       "author": "Equipo Laucraft",
       "size": 341,
       "updated_at": "2026-12-12T03:29:30Z"
+    },
+    {
+      "id": "config-equipo",
+      "name": "Config Equipo",
+      "description": "Configuración compartida de ejemplo, sin ejecutable.",
+      "icon": null,
+      "category": "config",
+      "version": "1.0.0",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/config-equipo-v1.0.0/config-equipo-1.0.0.zip",
+      "sha256": "dc3bcab50a0b78315eb2581b550078a51a4902fbaa3c754e65711205cbf79534",
+      "install_type": "config",
+      "launch": null,
+      "requirements": [],
+      "changelog": "- Configuración inicial del equipo.",
+      "author": "Equipo Laucraft",
+      "size": 431,
+      "updated_at": "2026-12-12T03:29:38Z"
     }
   ]
 }
