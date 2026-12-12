@@ -1,0 +1,4 @@
+# Los bytes del cat?logo y su firma deben llegar intactos: no convertir finales de l?nea.
+* text=auto
+catalog.json -text
+catalog.json.sig -text
