@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-12T03:29:22Z",
+  "updated_at": "2026-12-12T03:29:30Z",
   "items": [
     {
       "id": "hola-mundo",
@@ -40,6 +40,25 @@
       "author": "Equipo Laucraft",
       "size": 696,
       "updated_at": "2026-12-12T03:29:22Z"
+    },
+    {
+      "id": "app-actualizable",
+      "name": "App Actualizable",
+      "description": "Herramienta de prueba que ya tiene una versión nueva publicada.",
+      "icon": null,
+      "category": "herramienta",
+      "version": "1.1.0",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/app-actualizable-v1.1.0/app-actualizable-1.1.0.zip",
+      "sha256": "c45f49c812d21433e9ba1c26a91652ec05a92b5e2279230feef4e87b7e33823a",
+      "install_type": "zip",
+      "launch": "AppActualizable.bat",
+      "requirements": [
+        "Windows 10 u 11"
+      ],
+      "changelog": "- Corrige el cierre inesperado.\n- Agrega un parámetro de ejemplo.",
+      "author": "Equipo Laucraft",
+      "size": 341,
+      "updated_at": "2026-12-12T03:29:30Z"
     }
   ]
 }
