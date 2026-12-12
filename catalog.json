@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-12T18:47:57Z",
+  "updated_at": "2026-12-12T18:48:19Z",
   "items": [
     {
       "id": "hola-mundo",
@@ -97,6 +97,32 @@
       "author": "OFICINA-DO-BERG",
       "size": 315974,
       "updated_at": "2026-12-12T18:47:57Z"
+    },
+    {
+      "id": "opencode-infinite",
+      "name": "OpenCode Infinite",
+      "description": "Interfaz y servicio para OpenCode Desktop que detecta chats cortados por límite de cuota, rota la salida de Cloudflare WARP y reanuda la conversación con un modelo gratuito fijado.",
+      "icon": null,
+      "category": "herramienta",
+      "version": "1.0.0",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/opencode-infinite-v1.0.0/opencode-infinite-1.0.0.zip",
+      "sha256": "f43720ae233cd5b0c8c55752e7d913b3140639ed8798eba61ad446b567bfdc9a",
+      "install_type": "script",
+      "launch": "install/Apply-Patch.cmd",
+      "requirements": [
+        "Windows 10 u 11",
+        "OpenCode Desktop instalado",
+        "Node.js en el PATH",
+        "Python 3.11 o superior",
+        "Cloudflare WARP"
+      ],
+      "changelog": "- Primera versión publicada en Laucraft.\n- Incluye el motor de CodeOpenFreedom dentro del paquete y el instalador desatendido.",
+      "author": "Lautaro",
+      "size": 191689,
+      "updated_at": "2026-12-12T18:48:19Z",
+      "scripts": [
+        "instalar.cmd"
+      ]
     }
   ]
 }
