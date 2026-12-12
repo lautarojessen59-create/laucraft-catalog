@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "updated_at": "2026-12-12T03:28:13Z",
+  "items": [
+    {
+      "id": "hola-mundo",
+      "name": "Hola Mundo",
+      "description": "App de prueba mínima para validar el circuito de instalación y apertura.",
+      "icon": null,
+      "category": "app",
+      "version": "1.0.0",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/hola-mundo-v1.0.0/hola-mundo-1.0.0.zip",
+      "sha256": "07608ef510c7e4508068009283827f06c6625ad9b4a81af0a6090fec2be4038e",
+      "install_type": "zip",
+      "launch": "HolaMundo.bat",
+      "requirements": [
+        "Windows 10 u 11",
+        "Sin permisos de administrador"
+      ],
+      "changelog": "- Primera versión de prueba.\n- Abre una ventana con un saludo.",
+      "author": "Equipo Laucraft",
+      "size": 591,
+      "updated_at": "2026-12-12T03:28:13Z"
+    }
+  ]
+}
