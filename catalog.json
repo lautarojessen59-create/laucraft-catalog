@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-12T18:48:33Z",
+  "updated_at": "2026-12-12T18:48:45Z",
   "items": [
     {
       "id": "hola-mundo",
@@ -145,6 +145,33 @@
       "author": "Lautaro",
       "size": 96749,
       "updated_at": "2026-12-12T18:48:33Z"
+    },
+    {
+      "id": "opencode-dictado",
+      "name": "OpenCode Dictado",
+      "description": "Botón de micrófono para OpenCode Desktop con transcripción local por whisper.cpp: graba, transcribe sin internet y deja el texto en el composer.",
+      "icon": null,
+      "category": "herramienta",
+      "version": "1.0.0",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/opencode-dictado-v1.0.0/opencode-dictado-1.0.0.zip",
+      "sha256": "725c47129475912ac5fe86302c0c0bc1f566bcebbf7452c29b90962576a8aef0",
+      "install_type": "script",
+      "launch": "abrir-dictado.cmd",
+      "requirements": [
+        "Windows 10 u 11",
+        "OpenCode Desktop instalado",
+        "Node.js 18 o superior",
+        "Micrófono configurado en Windows",
+        "3 GB libres en disco",
+        "Internet en la primera apertura (dependencias de ~1.100 MB)"
+      ],
+      "changelog": "- Primera versión publicada en Laucraft.\n- Paquete liviano: modelos y binarios se descargan en la primera apertura.\n- Incluye reparador del parche, plugin de arranque y restaurador del OpenCode original.",
+      "author": "Lautaro",
+      "size": 28114,
+      "updated_at": "2026-12-12T18:48:45Z",
+      "scripts": [
+        "instalar.cmd"
+      ]
     }
   ]
 }
