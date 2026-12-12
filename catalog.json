@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-12T18:49:19Z",
+  "updated_at": "2026-12-12T19:55:52Z",
   "items": [
     {
       "id": "codeopenfreedom",
@@ -122,6 +122,28 @@
       "scripts": [
         "instalar.cmd"
       ]
+    },
+    {
+      "id": "steam-unlock-suite",
+      "name": "Steam Unlock Suite",
+      "description": "Suite de desbloqueo para Steam: instala Millennium, SteamTools y Sky Tools, inyecta licencias y verifica los plugins al final. Cierra Steam antes de abrirla.",
+      "icon": "https://raw.githubusercontent.com/lautarojessen59-create/laucraft-catalog/main/icons/steam-unlock-suite.png",
+      "category": "herramienta",
+      "version": "1.4.0",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/steam-unlock-suite-v1.4.0/steam-unlock-suite-1.4.0.zip",
+      "sha256": "f6951bd8de8e8f1b162b40101b40274261932610170e3c7e4f5233cd10d91519",
+      "install_type": "zip",
+      "launch": "Steam-Unlock-Suite.bat",
+      "requirements": [
+        "Windows 10 u 11",
+        "Permisos de administrador (UAC)",
+        "Steam instalado y cerrado",
+        "Conexión a internet para descargar los componentes"
+      ],
+      "changelog": "- Primera versión publicada en Laucraft.\n- Incluye el lanzador autoejecutable y el script legible en PowerShell.\n- Instala Millennium, SteamTools y Sky Tools, y verifica los plugins al final.",
+      "author": "Lautaro",
+      "size": 79915,
+      "updated_at": "2026-12-12T19:55:52Z"
     }
   ]
 }
