@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-12T03:49:43Z",
+  "updated_at": "2026-12-12T18:47:57Z",
   "items": [
     {
       "id": "hola-mundo",
@@ -76,6 +76,27 @@
       "author": "Equipo Laucraft",
       "size": 431,
       "updated_at": "2026-12-12T03:29:38Z"
+    },
+    {
+      "id": "codeopenfreedom",
+      "name": "CodeOpenFreedom",
+      "description": "Capa de conectividad y reintento para OpenCode CLI: detecta límites de uso, rota la salida de Cloudflare WARP y retoma la conversación con el mismo modelo o con otro modelo gratuito.",
+      "icon": null,
+      "category": "herramienta",
+      "version": "1.0.0",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/codeopenfreedom-v1.0.0/codeopenfreedom-1.0.0.zip",
+      "sha256": "18bb66aeec96b8de40f7e0d1d4e9f0d3e7af398971e6fda645cd701749ecc217",
+      "install_type": "zip",
+      "launch": "INICIAR.bat",
+      "requirements": [
+        "Windows 10 u 11",
+        "Python 3.8 o superior",
+        "Cloudflare WARP instalado"
+      ],
+      "changelog": "- Primera versión publicada en Laucraft.\n- Incluye el lanzador para Windows y la documentación en español.",
+      "author": "OFICINA-DO-BERG",
+      "size": 315974,
+      "updated_at": "2026-12-12T18:47:57Z"
     }
   ]
 }
