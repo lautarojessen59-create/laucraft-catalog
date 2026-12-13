@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-13T05:51:59Z",
+  "updated_at": "2026-12-13T05:54:11Z",
   "items": [
     {
       "id": "codeopenfreedom",
@@ -94,31 +94,6 @@
       "author": "Lautaro",
       "size": 28114,
       "updated_at": "2026-12-12T18:48:45Z",
-      "scripts": [
-        "instalar.cmd"
-      ]
-    },
-    {
-      "id": "optimizar-fr",
-      "name": "Optimizar para Jugar FR",
-      "description": "Optimizador para Windows 10/11 que libera memoria, desactiva telemetria y servicios de fondo, ajusta latencia, red, GPU y energia, limpia temporales y deja un macro de AutoHotkey para jugar.",
-      "icon": "https://raw.githubusercontent.com/lautarojessen59-create/laucraft-catalog/main/icons/optimizar-fr.png",
-      "category": "herramienta",
-      "version": "1.0.0",
-      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/optimizar-fr-v1.0.0/optimizar-fr-1.0.0.zip",
-      "sha256": "a97edca97381e98d5a91f2a0d1ab340be2122864f307adb1baf640187bff4385",
-      "install_type": "script",
-      "launch": "Optimizar_Para_Jugar_FR.bat",
-      "requirements": [
-        "Windows 10 u 11",
-        "Permisos de administrador",
-        "Cerrar los programas abiertos antes de ejecutarlo",
-        "AutoHotkey v2 (opcional, para el macro F/P)"
-      ],
-      "changelog": "- Primera versión publicada en Laucraft.\n- Incluye el script de AutoHotkey y un restaurador de servicios, energía y entrada.",
-      "author": "Lautaro",
-      "size": 10784,
-      "updated_at": "2026-12-12T18:48:57Z",
       "scripts": [
         "instalar.cmd"
       ]
