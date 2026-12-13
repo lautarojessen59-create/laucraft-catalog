@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-12T19:55:52Z",
+  "updated_at": "2026-12-13T02:11:44Z",
   "items": [
     {
       "id": "codeopenfreedom",
@@ -8,9 +8,9 @@
       "description": "Capa de conectividad y reintento para OpenCode CLI: detecta límites de uso, rota la salida de Cloudflare WARP y retoma la conversación con el mismo modelo o con otro modelo gratuito.",
       "icon": "https://raw.githubusercontent.com/lautarojessen59-create/laucraft-catalog/main/icons/codeopenfreedom.png",
       "category": "herramienta",
-      "version": "1.0.0",
-      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/codeopenfreedom-v1.0.0/codeopenfreedom-1.0.0.zip",
-      "sha256": "18bb66aeec96b8de40f7e0d1d4e9f0d3e7af398971e6fda645cd701749ecc217",
+      "version": "1.0.1",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/codeopenfreedom-v1.0.1/codeopenfreedom-1.0.1.zip",
+      "sha256": "7e317d3f56c8a06eceb6e46b6a5d5a5a603696c998caed415e1abd7a2f8ed896",
       "install_type": "zip",
       "launch": "INICIAR.bat",
       "requirements": [
@@ -18,10 +18,10 @@
         "Python 3.8 o superior",
         "Cloudflare WARP instalado"
       ],
-      "changelog": "- Primera versión publicada en Laucraft.\n- Incluye el lanzador para Windows y la documentación en español.",
+      "changelog": "- Corrige falsos positivos al retomar conversaciones: solo ok, no_session y auth cuentan como éxito.\n- El reinicio del servicio de fondo es idempotente por ruta, verifica que el servicio responda y reconoce opencode-cli.exe serve --service.\n- deep_reset verifica el backup antes de borrar y restaura si algo falla.",
       "author": "OFICINA-DO-BERG",
-      "size": 315974,
-      "updated_at": "2026-12-12T18:47:57Z"
+      "size": 330452,
+      "updated_at": "2026-12-13T02:11:44Z"
     },
     {
       "id": "opencode-infinite",
