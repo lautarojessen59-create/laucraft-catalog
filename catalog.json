@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-13T16:06:14Z",
+  "updated_at": "2026-12-13T16:17:49Z",
   "items": [
     {
       "id": "codeopenfreedom",
@@ -160,7 +160,7 @@
       "changelog": "- Contador de FPS por ETW (sin inyectar nada): FPS normal, 1% bajo y pico, primero en el panel horizontal y en el vertical.\n- Casilla \"Contador FPS\" en la vista Overlay; si Windows no da permiso de eventos de rendimiento muestra n/d sin pedir administrador.\n- Panel flotante click-through con CPU, GPU, RAM y VRAM.\n- Dos estilos: horizontal en tarjetas o vertical tipo Afterburner.\n- Vista Rendimiento con optimizador de juego: perfil de cierre, auto-detectar inicio/fin y restauracion de energia.\n- Vista Perfiles para crear, duplicar, editar y eliminar perfiles de cierre, con persistencia.\n- Vista Ajustes de delay: filtro de teclas, aceleracion del mouse, modo juego y timer de 1 ms.\n- El panel queda siempre visible al abrir los ajustes; solo se oculta con Ctrl+Alt+O.\n- Escala del panel de 50% a 150% y navegacion renombrada a Overlay.",
       "author": "OFICINA-DO-BERG",
       "size": 221374,
-      "updated_at": "2026-12-13T16:06:14Z"
+      "updated_at": "2026-12-13T16:17:49Z"
     }
   ]
 }
