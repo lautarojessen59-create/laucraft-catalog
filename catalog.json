@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-13T05:54:11Z",
+  "updated_at": "2026-12-13T06:48:13Z",
   "items": [
     {
       "id": "codeopenfreedom",
@@ -55,21 +55,21 @@
       "description": "Proxy local compatible con OpenAI y Anthropic que expone los modelos gratuitos de OpenCode Zen a otros agentes y rota la salida de Cloudflare WARP cuando la cuota por IP se agota.",
       "icon": "https://raw.githubusercontent.com/lautarojessen59-create/laucraft-catalog/main/icons/opencode-zen-proxy.png",
       "category": "herramienta",
-      "version": "1.0.0",
-      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/opencode-zen-proxy-v1.0.0/opencode-zen-proxy-1.0.0.zip",
-      "sha256": "021218a8a2b00f8ee58ab04bbcd5896ed7f2f14d8f258d244e3ae1bc6b49635b",
+      "version": "1.0.1",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/opencode-zen-proxy-v1.0.1/opencode-zen-proxy-1.0.1.zip",
+      "sha256": "012c625b054f17c9e5da1fcb706bcbbb523b4f27e0891a68d22cffad372052a7",
       "install_type": "zip",
       "launch": "INICIAR_PROXY.bat",
       "requirements": [
         "Windows 10 u 11",
         "Node.js 20 o superior",
-        "Cloudflare WARP instalado",
-        "Una clave de licencia de WARP (se pide al abrir)"
+        "Cloudflare WARP (opcional: solo hace falta para rotar la IP)",
+        "Una clave de licencia de WARP (opcional, se pide al abrir)"
       ],
-      "changelog": "- Primera versión publicada en Laucraft.\n- El paquete no incluye claves: se piden en el primer arranque y quedan solo en la carpeta instalada.",
+      "changelog": "- Corrige el error «C:\\Program no se reconoce como un comando interno o externo» que aparecía al iniciar: ahora warp-cli se ejecuta sin pasar por el shell y funciona aunque la ruta tenga espacios.\n- Si Cloudflare WARP no está instalado o no arranca, el proxy inicia igual y solo avisa que la rotación automática de IP queda desactivada.\n- Mensajes de inicio más claros: ya no aparecen la advertencia técnica ni el aviso de sincronización como si fueran fallas.",
       "author": "Lautaro",
-      "size": 96749,
-      "updated_at": "2026-12-12T18:48:33Z"
+      "size": 98950,
+      "updated_at": "2026-12-13T06:48:13Z"
     },
     {
       "id": "opencode-dictado",
