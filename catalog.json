@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-13T16:17:49Z",
+  "updated_at": "2026-12-13T16:30:51Z",
   "items": [
     {
       "id": "codeopenfreedom",
@@ -148,19 +148,19 @@
       "description": "Panel flotante liviano que muestra CPU, GPU, RAM, VRAM y FPS en tiempo real sobre cualquier juego o aplicacion. Se puede usar en horizontal con tarjetas o en vertical estilo MSI Afterburner, es click-through y trae ventana de ajustes propia.",
       "icon": "https://raw.githubusercontent.com/lautarojessen59-create/laucraft-catalog/main/icons/overlay-perf.png",
       "category": "herramienta",
-      "version": "1.2.0",
-      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/overlay-perf-v1.2.0/overlay-perf-1.2.0.zip",
-      "sha256": "47964b752751c8011db3ddeb1ff7146150a9d938d9f26f60f760a915867169b1",
+      "version": "1.2.1",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/overlay-perf-v1.2.1/overlay-perf-1.2.1.zip",
+      "sha256": "2125eea3b5e88c0d5460546c1ec29d7fb73eaf7225ac137219e89bf93f2fc398",
       "install_type": "zip",
       "launch": "overlay-perf.exe",
       "requirements": [
         "Windows 10 u 11 (64 bits)",
         "Tarjeta grafica con DirectX 11"
       ],
-      "changelog": "- Contador de FPS por ETW (sin inyectar nada): FPS normal, 1% bajo y pico, primero en el panel horizontal y en el vertical.\n- Casilla \"Contador FPS\" en la vista Overlay; si Windows no da permiso de eventos de rendimiento muestra n/d sin pedir administrador.\n- Panel flotante click-through con CPU, GPU, RAM y VRAM.\n- Dos estilos: horizontal en tarjetas o vertical tipo Afterburner.\n- Vista Rendimiento con optimizador de juego: perfil de cierre, auto-detectar inicio/fin y restauracion de energia.\n- Vista Perfiles para crear, duplicar, editar y eliminar perfiles de cierre, con persistencia.\n- Vista Ajustes de delay: filtro de teclas, aceleracion del mouse, modo juego y timer de 1 ms.\n- El panel queda siempre visible al abrir los ajustes; solo se oculta con Ctrl+Alt+O.\n- Escala del panel de 50% a 150% y navegacion renombrada a Overlay.",
+      "changelog": "- Arreglo: al abrir el programa a mano (icono, acceso directo o el boton Abrir de Laucraft) siempre aparece la ventana de ajustes; antes, si el panel estaba apagado, no se veia nada.\n- Arreglo: si el programa ya estaba abierto en la bandeja, volver a abrirlo trae la ventana de ajustes al frente en vez de no hacer nada.\n- El inicio automatico con Windows sigue arrancando solo en la bandeja, sin abrir ventanas.\n- Contador de FPS por ETW (sin inyectar nada): FPS normal, 1% bajo y pico, primero en el panel horizontal y en el vertical.\n- Casilla \"Contador FPS\" en la vista Overlay; si Windows no da permiso de eventos de rendimiento muestra n/d sin pedir administrador.\n- Panel flotante click-through con CPU, GPU, RAM y VRAM.\n- Dos estilos: horizontal en tarjetas o vertical tipo Afterburner.\n- Vista Rendimiento con optimizador de juego: perfil de cierre, auto-detectar inicio/fin y restauracion de energia.\n- Vista Perfiles para crear, duplicar, editar y eliminar perfiles de cierre, con persistencia.\n- Vista Ajustes de delay: filtro de teclas, aceleracion del mouse, modo juego y timer de 1 ms.\n- El panel queda siempre visible al abrir los ajustes; solo se oculta con Ctrl+Alt+O.\n- Escala del panel de 50% a 150% y navegacion renombrada a Overlay.",
       "author": "OFICINA-DO-BERG",
-      "size": 221374,
-      "updated_at": "2026-12-13T16:17:49Z"
+      "size": 221535,
+      "updated_at": "2026-12-13T16:30:51Z"
     }
   ]
 }
