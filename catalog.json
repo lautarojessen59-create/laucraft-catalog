@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-13T04:41:56Z",
+  "updated_at": "2026-12-13T05:50:22Z",
   "items": [
     {
       "id": "codeopenfreedom",
@@ -166,6 +166,26 @@
       "author": "Lautaro",
       "size": 554144,
       "updated_at": "2026-12-13T02:47:12Z"
+    },
+    {
+      "id": "overlay-perf",
+      "name": "Overlay Perf",
+      "description": "Panel flotante liviano que muestra CPU, GPU, RAM y VRAM en tiempo real sobre cualquier juego o aplicacion. Se puede usar en horizontal con tarjetas o en vertical estilo MSI Afterburner, es click-through y trae ventana de ajustes propia.",
+      "icon": "https://raw.githubusercontent.com/lautarojessen59-create/laucraft-catalog/main/icons/overlay-perf.png",
+      "category": "herramienta",
+      "version": "1.1.0",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/overlay-perf-v1.1.0/overlay-perf-1.1.0.zip",
+      "sha256": "91f3f668f84b1a6178fd58dfe169d13e9d8eaec8aa379f010d7ae2c1660d0da4",
+      "install_type": "zip",
+      "launch": "overlay-perf.exe",
+      "requirements": [
+        "Windows 10 u 11 (64 bits)",
+        "Tarjeta grafica con DirectX 11"
+      ],
+      "changelog": "- Version inicial del panel flotante click-through con CPU, GPU, RAM y VRAM.\n- Dos estilos: horizontal en tarjetas o vertical tipo Afterburner.\n- Vista Rendimiento con optimizador de juego: perfil de cierre, auto-detectar inicio/fin y restauracion de energia.\n- Vista Perfiles para crear, duplicar, editar y eliminar perfiles de cierre, con persistencia.\n- Vista Ajustes de delay: filtro de teclas, aceleracion del mouse, modo juego y timer de 1 ms.\n- El panel queda siempre visible al abrir los ajustes; solo se oculta con Ctrl+Alt+O.\n- Escala del panel de 50% a 150% y navegacion renombrada a Overlay.",
+      "author": "OFICINA-DO-BERG",
+      "size": 206535,
+      "updated_at": "2026-12-13T05:50:22Z"
     }
   ]
 }
