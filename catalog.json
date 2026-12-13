@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-13T06:48:13Z",
+  "updated_at": "2026-12-13T07:03:11Z",
   "items": [
     {
       "id": "codeopenfreedom",
@@ -29,9 +29,9 @@
       "description": "Interfaz y servicio para OpenCode Desktop que detecta chats cortados por límite de cuota, rota la salida de Cloudflare WARP y reanuda la conversación con un modelo gratuito fijado.",
       "icon": "https://raw.githubusercontent.com/lautarojessen59-create/laucraft-catalog/main/icons/opencode-infinite.png",
       "category": "herramienta",
-      "version": "1.0.1",
-      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/opencode-infinite-v1.0.1/opencode-infinite-1.0.1.zip",
-      "sha256": "4881dd4fab68f5c02475c9638fd49672ca6b7720a8ee0aec0f168fcc3f774ca3",
+      "version": "1.1.0",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/opencode-infinite-v1.1.0/opencode-infinite-1.1.0.zip",
+      "sha256": "e69d2dc386f93531ab779abafb30c2efbb44d4eb08e4fbebef3054fac79de864",
       "install_type": "script",
       "launch": "install/Apply-Patch.cmd",
       "requirements": [
@@ -41,10 +41,10 @@
         "Python 3.11 o superior",
         "Cloudflare WARP"
       ],
-      "changelog": "- Corrige el instalador: la verificación del app.asar fallaba aunque el parche estuviera aplicado.\n- Ahora comprueba además que el preload aplicado sea exactamente el del paquete.\n- Mantiene el motor de CodeOpenFreedom y el instalador desatendido.",
+      "changelog": "- Nuevo botón Frenar: mientras hay un trabajo en curso, el botón principal pasa a Frenar (rojo) y aparece un ■ en la cabecera del registro.\n- Frenar corta la espera de reintento, detiene los procesos opencode lanzados por el servicio y deja el chat pendiente, no fallido.\n- El reset automático queda en pausa hasta el próximo Reset limit manual. Nueva ruta POST /api/stop.",
       "author": "Lautaro",
-      "size": 192574,
-      "updated_at": "2026-12-13T05:51:59Z",
+      "size": 195261,
+      "updated_at": "2026-12-13T07:03:11Z",
       "scripts": [
         "instalar.cmd"
       ]
