@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-14T07:56:26Z",
+  "updated_at": "2026-12-14T09:13:55Z",
   "items": [
     {
       "id": "codeopenfreedom",
@@ -165,12 +165,12 @@
     {
       "id": "jarvis",
       "name": "Jarvis",
-      "description": "Asistente de voz con isla dinamica para Windows: vive escondido en el borde superior y aparece cuando decis «hey Jarvis». Escucha en espanol rioplatense, abre apps y sitios, busca, controla volumen, brillo y musica, toca botones o cuentas en la pantalla cuando se lo pedis, y muestra lo que escucho antes de actuar. Ejecuta directo los comandos claros y pregunta solo cuando no entiende el destino.",
+      "description": "Asistente de voz con isla dinamica para Windows: vive escondido en el borde superior y aparece cuando decis «hey Jarvis». Escucha en espanol rioplatense, abre apps y sitios, busca, controla volumen, brillo y musica, toca botones o cuentas en la pantalla, manda mensajes de WhatsApp y prompts a OpenCode dictados por voz (siempre con confirmacion), y muestra lo que escucho antes de actuar.",
       "icon": "https://raw.githubusercontent.com/lautarojessen59-create/laucraft-catalog/main/icons/jarvis.png",
       "category": "herramienta",
-      "version": "0.6.1",
-      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/jarvis-v0.6.1/jarvis-0.6.1.zip",
-      "sha256": "93ab49fd2128279db942565d79105a2579586054e2bc586fd61559a432f9bfcc",
+      "version": "0.7.0",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/jarvis-v0.7.0/jarvis-0.7.0.zip",
+      "sha256": "e1220f7444686c031de71a7714d362c8193058b1b12ea0e08d2e814660ca3d3f",
       "install_type": "zip",
       "launch": "jarvis.exe",
       "requirements": [
@@ -179,10 +179,10 @@
         "Microfono para hablarle",
         "Conexion a internet la primera vez (modelos de voz: 181 MB + 78 MB)"
       ],
-      "changelog": "- Icono propio del ejecutable en todos los tamanos (16 a 256 px): la isla lima sobre fondo oscuro, nitida en la barra de tareas, el escritorio y la bandeja. Antes llevaba un icono provisional violeta de 32 px.\\n- Sin cambios de comportamiento respecto de la 0.6.0.",
+      "changelog": "- Mensajes de WhatsApp por voz: «mandale un mensaje a mama diciendo que llego tarde». Abre el chat, verifica el contacto y muestra una tarjeta con el texto exacto antes de enviar.\\n- Prompts a OpenCode: «mandale un prompt a OpenCode diciendo como vas».\\n- Nada se escribe ni se envia sin confirmar; cancelar deja el chat sin borrador.\\n- El nombre del contacto se busca con Ctrl+F y se verifica que haya quedado en el buscador: un error de foco no puede mandar el nombre como mensaje.",
       "author": "Lautaro",
-      "size": 1141137,
-      "updated_at": "2026-12-14T07:56:26Z"
+      "size": 1176617,
+      "updated_at": "2026-12-14T09:13:55Z"
     }
   ]
 }
