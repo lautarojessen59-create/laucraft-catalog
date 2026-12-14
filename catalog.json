@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-14T07:52:06Z",
+  "updated_at": "2026-12-14T07:56:26Z",
   "items": [
     {
       "id": "codeopenfreedom",
@@ -168,9 +168,9 @@
       "description": "Asistente de voz con isla dinamica para Windows: vive escondido en el borde superior y aparece cuando decis «hey Jarvis». Escucha en espanol rioplatense, abre apps y sitios, busca, controla volumen, brillo y musica, toca botones o cuentas en la pantalla cuando se lo pedis, y muestra lo que escucho antes de actuar. Ejecuta directo los comandos claros y pregunta solo cuando no entiende el destino.",
       "icon": "https://raw.githubusercontent.com/lautarojessen59-create/laucraft-catalog/main/icons/jarvis.png",
       "category": "herramienta",
-      "version": "0.6.0",
-      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/jarvis-v0.6.0/jarvis-0.6.0.zip",
-      "sha256": "5c79b9ae87e44225dd49ec0223ec146f9927717c433dfa66788b73e8ac7df944",
+      "version": "0.6.1",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/jarvis-v0.6.1/jarvis-0.6.1.zip",
+      "sha256": "93ab49fd2128279db942565d79105a2579586054e2bc586fd61559a432f9bfcc",
       "install_type": "zip",
       "launch": "jarvis.exe",
       "requirements": [
@@ -179,10 +179,10 @@
         "Microfono para hablarle",
         "Conexion a internet la primera vez (modelos de voz: 181 MB + 78 MB)"
       ],
-      "changelog": "- Tocar la pantalla por voz: «toca Aceptar», «toca la cuenta del medio» o «dale clic al siete». Lee la ventana por accesibilidad y por OCR de Windows, busca el texto y hace clic en el punto exacto.\n- Entiende posiciones: la primera, la ultima y la del medio eligen dentro de la fila de tarjetas u opciones mas cercana al centro de la ventana.\n- Antes de tocar muestra la vista previa de 0,9 s; un clic en la isla cancela. Despues del clic queda un anillo verde sobre el punto durante 1,9 s.\n- La captura funciona aunque otra ventana tape la de destino, y si el texto aparece varias veces gana la coincidencia mas cercana al centro.\n- El reconocimiento no cambia: small-q5_1 sigue acertando 15/15 con unos 0,6 s por comando.",
+      "changelog": "- Icono propio del ejecutable en todos los tamanos (16 a 256 px): la isla lima sobre fondo oscuro, nitida en la barra de tareas, el escritorio y la bandeja. Antes llevaba un icono provisional violeta de 32 px.\\n- Sin cambios de comportamiento respecto de la 0.6.0.",
       "author": "Lautaro",
-      "size": 1152238,
-      "updated_at": "2026-12-14T07:52:06Z"
+      "size": 1141137,
+      "updated_at": "2026-12-14T07:56:26Z"
     }
   ]
 }
