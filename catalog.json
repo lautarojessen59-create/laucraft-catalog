@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T00:13:03Z",
+  "updated_at": "2026-12-15T00:49:47Z",
   "items": [
     {
       "id": "codeopenfreedom",
@@ -165,12 +165,12 @@
     {
       "id": "jarvis",
       "name": "Jarvis",
-      "description": "Asistente de voz con isla dinamica para Windows: vive escondido en el borde superior y aparece cuando decis «hey Jarvis». Escucha en espanol rioplatense, abre apps y sitios, busca, controla volumen, brillo y musica, toca botones o cuentas en la pantalla, manda mensajes de WhatsApp y prompts a OpenCode dictados por voz (siempre con confirmacion), y muestra lo que escucho antes de actuar.",
+      "description": "Asistente de voz con isla dinamica para Windows: vive escondido en el borde superior y aparece cuando decis «hey Jarvis». Escucha en espanol rioplatense, abre apps y sitios, busca, controla volumen, brillo y musica, toca botones o cuentas en la pantalla, manda mensajes de WhatsApp y prompts a OpenCode dictados por voz (siempre con confirmacion), entiende varias ordenes en una sola frase y las hace en orden, y muestra lo que escucho antes de actuar.",
       "icon": "https://raw.githubusercontent.com/lautarojessen59-create/laucraft-catalog/main/icons/jarvis.png",
       "category": "herramienta",
-      "version": "0.7.1",
-      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/jarvis-v0.7.1/jarvis-0.7.1.zip",
-      "sha256": "cac04d1c7d1af4aab7cb8b07ee0dcd8d4ec7767320943fd323750571bdc6bc3c",
+      "version": "0.8.0",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/jarvis-v0.8.0/jarvis-0.8.0.zip",
+      "sha256": "cf23bd43c3cd084651d8f47dcf6e4e80e6126451d04bc82ff6518c4532ef94e4",
       "install_type": "zip",
       "launch": "jarvis.exe",
       "requirements": [
@@ -179,10 +179,10 @@
         "Microfono para hablarle",
         "Conexion a internet la primera vez (modelos de voz: 181 MB + 78 MB)"
       ],
-      "changelog": "- La isla se esconde mientras prepara el envio para no tapar el buscador ni la lista de WhatsApp, y vuelve con la tarjeta de confirmacion.\\n- El aviso de privacidad de WhatsApp se cierra y se verifica; si no se puede cerrar, no se escribe nada.\\n- El chat se abre solo con clic (sin Enter de respaldo), para que un borrador nunca se envie solo.\\n- «Prompt» se entiende aunque la transcripcion lo deforme («prampta»).\\n- Chrome queda al frente despues de abrirlo o buscar.",
+      "changelog": "- Varias ordenes en una sola frase, en orden: «abrí Chrome, después abrí YouTube y también después abrí Spotify».\\n- Conectores tolerantes: y, después, luego, al terminar con eso, por último, comas y puntos.\\n- Si una app no está instalada, avisa y sigue con las demás; si hay versión web (Spotify), la abre en el navegador.\\n- Se verifica el protocolo y se cierra el diálogo «Elegir una aplicación» para no dejarlo abierto ni reportar un éxito falso.",
       "author": "Lautaro",
-      "size": 1183855,
-      "updated_at": "2026-12-15T00:13:03Z"
+      "size": 1192524,
+      "updated_at": "2026-12-15T00:49:47Z"
     }
   ]
 }
