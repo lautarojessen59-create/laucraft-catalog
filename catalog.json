@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T04:38:11Z",
+  "updated_at": "2026-12-15T05:05:26Z",
   "items": [
     {
       "id": "codeopenfreedom",
@@ -168,9 +168,9 @@
       "description": "Asistente de voz con isla dinámica para Windows: vive escondido en el borde superior y aparece cuando decís «hey Jarvis». Contesta hablando con voz argentina (frases grabadas, sin internet) cuando le preguntás o algo falla; escucha en español rioplatense, abre apps y sitios, busca, controla volumen, brillo y música, toca botones o cuentas en la pantalla, manda mensajes de WhatsApp y prompts a OpenCode dictados por voz (siempre con confirmación), entiende varias órdenes en una sola frase y las hace en orden con una tira de progreso, deja 4 segundos de escucha para dictar más, divide la pantalla entre dos apps y pone ventanas en pantalla completa por voz.",
       "icon": "https://raw.githubusercontent.com/lautarojessen59-create/laucraft-catalog/main/icons/jarvis.png",
       "category": "herramienta",
-      "version": "0.14.0",
-      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/jarvis-v0.14.0/jarvis-0.14.0.zip",
-      "sha256": "a9683372da1f8d914cf0650bdacfbc92ac1767d44e469d0872eb6c42f3066318",
+      "version": "0.15.0",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/jarvis-v0.15.0/jarvis-0.15.0.zip",
+      "sha256": "f639a0c80af6afa84b32d283d0ddd1b225f92bb2563fa1c7791a7f0f5fe38660",
       "install_type": "zip",
       "launch": "jarvis.exe",
       "requirements": [
@@ -179,10 +179,10 @@
         "Microfono para hablarle",
         "Conexion a internet la primera vez (modelos de voz: 181 MB + 78 MB)"
       ],
-      "changelog": "- Apertura animada: al llamar a Jarvis (voz, atajo, bandeja o Laucraft) la isla crece desde arriba con un resorte y un fundido corto, sin aparecer de golpe.\n- Cierre animado: se encoge y se desvanece antes de esconderse; si la volvés a llamar mientras se cierra, retoma desde donde estaba y vuelve a crecer.\n- Pantalla de bienvenida: la primera vez muestra «Hola, soy Jarvis» con tres pasos animados (decir «hey Jarvis», pedir lo que quieras, mirar y confirmar), ejemplos y los botones «Probar ahora» y «Listo».\n- Se cierra sola a los 32 segundos si nadie la toca, con un clic fuera o con «Listo»; se reabre desde la bandeja en «Cómo funciona».\n- Abrir desde Laucraft ahora muestra la isla con animación y se vuelve a dormir sola. config.ini suma bienvenida=1/0.",
+      "changelog": "- Selector de micrófono en el menú de la bandeja: lista los activos, marca los virtuales y muestra cuál está usando; en automático prefiere uno real y reinicia la escucha al cambiar.\n- Mejor audio de entrada: acepta 24 y 32 bits, saca la continua y el zumbido, aplica antialias al bajar a 16 kHz y normaliza el volumen de los comandos.\n- Segmentación más tolerante: histéresis, 400 ms de audio previo y 600 ms de silencio para cerrar la frase; los golpes de ruido se descartan por pico.\n- Menos alucinaciones: ya no inventa «suscribite» ni «subtítulos» cuando hay ruido; se descartan los segmentos sin voz y las repeticiones.\n- Entiende más: suma Laucraft, alias de OpenCode y abre apps o sitios aunque la frase traiga ruido. «Tocas» ya no se confunde con «notas».",
       "author": "Lautaro",
-      "size": 1636907,
-      "updated_at": "2026-12-15T04:38:11Z"
+      "size": 1652619,
+      "updated_at": "2026-12-15T05:05:26Z"
     }
   ]
 }
