@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T00:49:47Z",
+  "updated_at": "2026-12-15T01:38:44Z",
   "items": [
     {
       "id": "codeopenfreedom",
@@ -165,12 +165,12 @@
     {
       "id": "jarvis",
       "name": "Jarvis",
-      "description": "Asistente de voz con isla dinamica para Windows: vive escondido en el borde superior y aparece cuando decis «hey Jarvis». Escucha en espanol rioplatense, abre apps y sitios, busca, controla volumen, brillo y musica, toca botones o cuentas en la pantalla, manda mensajes de WhatsApp y prompts a OpenCode dictados por voz (siempre con confirmacion), entiende varias ordenes en una sola frase y las hace en orden, y muestra lo que escucho antes de actuar.",
+      "description": "Asistente de voz con isla dinamica para Windows: vive escondido en el borde superior y aparece cuando decis «hey Jarvis». Escucha en espanol rioplatense, abre apps y sitios, busca, controla volumen, brillo y musica, toca botones o cuentas en la pantalla, manda mensajes de WhatsApp y prompts a OpenCode dictados por voz (siempre con confirmacion), entiende varias ordenes en una sola frase y las hace en orden con una tira de progreso, deja 4 segundos de escucha para dictar mas y divide la pantalla entre dos apps.",
       "icon": "https://raw.githubusercontent.com/lautarojessen59-create/laucraft-catalog/main/icons/jarvis.png",
       "category": "herramienta",
-      "version": "0.8.0",
-      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/jarvis-v0.8.0/jarvis-0.8.0.zip",
-      "sha256": "cf23bd43c3cd084651d8f47dcf6e4e80e6126451d04bc82ff6518c4532ef94e4",
+      "version": "0.9.0",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/jarvis-v0.9.0/jarvis-0.9.0.zip",
+      "sha256": "5a71047049629aee7059c9f8c3c9e6d92ced71955a0eff49fd42459e46453d38",
       "install_type": "zip",
       "launch": "jarvis.exe",
       "requirements": [
@@ -179,10 +179,10 @@
         "Microfono para hablarle",
         "Conexion a internet la primera vez (modelos de voz: 181 MB + 78 MB)"
       ],
-      "changelog": "- Varias ordenes en una sola frase, en orden: «abrí Chrome, después abrí YouTube y también después abrí Spotify».\\n- Conectores tolerantes: y, después, luego, al terminar con eso, por último, comas y puntos.\\n- Si una app no está instalada, avisa y sigue con las demás; si hay versión web (Spotify), la abre en el navegador.\\n- Se verifica el protocolo y se cierra el diálogo «Elegir una aplicación» para no dejarlo abierto ni reportar un éxito falso.",
+      "changelog": "- Se fue la tarjeta «¿Querés otra cosa?»: al terminar una acción la isla escucha 4 segundos y se cierra sola.\n- Varios comandos dictados se encolan y se ejecutan al final, en orden, con una tira de progreso real (ícono, tilde y barra por comando).\n- Pantalla dividida por voz: «poné OpenCode a la izquierda y WhatsApp a la derecha»; abre la app si falta y acomoda las ventanas reales.\n- «Abrí Chrome y buscá gatos» se ve como dos pasos y se ejecuta de a uno; si falla y seguía un clic, la tanda se corta.",
       "author": "Lautaro",
-      "size": 1192524,
-      "updated_at": "2026-12-15T00:49:47Z"
+      "size": 1219084,
+      "updated_at": "2026-12-15T01:38:44Z"
     }
   ]
 }
