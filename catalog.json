@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T02:02:32Z",
+  "updated_at": "2026-12-15T02:33:42Z",
   "items": [
     {
       "id": "codeopenfreedom",
@@ -165,12 +165,12 @@
     {
       "id": "jarvis",
       "name": "Jarvis",
-      "description": "Asistente de voz con isla dinamica para Windows: vive escondido en el borde superior y aparece cuando decis «hey Jarvis». Escucha en espanol rioplatense, abre apps y sitios, busca, controla volumen, brillo y musica, toca botones o cuentas en la pantalla, manda mensajes de WhatsApp y prompts a OpenCode dictados por voz (siempre con confirmacion), entiende varias ordenes en una sola frase y las hace en orden con una tira de progreso, deja 4 segundos de escucha para dictar mas y divide la pantalla entre dos apps.",
+      "description": "Asistente de voz con isla dinamica para Windows: vive escondido en el borde superior y aparece cuando decis «hey Jarvis». Escucha en espanol rioplatense, abre apps y sitios, busca, controla volumen, brillo y musica, toca botones o cuentas en la pantalla, manda mensajes de WhatsApp y prompts a OpenCode dictados por voz (siempre con confirmacion), entiende varias ordenes en una sola frase y las hace en orden con una tira de progreso, deja 4 segundos de escucha para dictar mas, divide la pantalla entre dos apps y pone ventanas en pantalla completa por voz.",
       "icon": "https://raw.githubusercontent.com/lautarojessen59-create/laucraft-catalog/main/icons/jarvis.png",
       "category": "herramienta",
-      "version": "0.9.0",
-      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/jarvis-v0.9.0/jarvis-0.9.0.zip",
-      "sha256": "5a71047049629aee7059c9f8c3c9e6d92ced71955a0eff49fd42459e46453d38",
+      "version": "0.10.0",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/jarvis-v0.10.0/jarvis-0.10.0.zip",
+      "sha256": "d351cb4927cfaf08d75edad8747e873b2d0ad49f520722a0ecc0a4611e2beabe",
       "install_type": "zip",
       "launch": "jarvis.exe",
       "requirements": [
@@ -179,10 +179,10 @@
         "Microfono para hablarle",
         "Conexion a internet la primera vez (modelos de voz: 181 MB + 78 MB)"
       ],
-      "changelog": "- Se fue la tarjeta «¿Querés otra cosa?»: al terminar una acción la isla escucha 4 segundos y se cierra sola.\n- Varios comandos dictados se encolan y se ejecutan al final, en orden, con una tira de progreso real (ícono, tilde y barra por comando).\n- Pantalla dividida por voz: «poné OpenCode a la izquierda y WhatsApp a la derecha»; abre la app si falta y acomoda las ventanas reales.\n- «Abrí Chrome y buscá gatos» se ve como dos pasos y se ejecuta de a uno; si falla y seguía un clic, la tanda se corta.",
+      "changelog": "- Pantalla completa por voz: «abrí YouTube en pantalla completa», «maximizá la ventana» y «salí de pantalla completa» maximizan o restauran la ventana real.\n- La primera orden se ejecuta apenas se reconoce, sin esperar los 4 segundos; la ventana de escucha sigue abierta para sumar más órdenes.\n- El panel crece solo según la cantidad de pasos y el largo del texto, pasa a modo íconos con muchas órdenes y los avisos largos ya no se cortan.\n- Nueva prueba --aviso-prueba para revisar avisos largos sin voz.",
       "author": "Lautaro",
-      "size": 1219084,
-      "updated_at": "2026-12-15T01:38:44Z"
+      "size": 1230371,
+      "updated_at": "2026-12-15T02:33:42Z"
     }
   ]
 }
