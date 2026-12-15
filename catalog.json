@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T02:33:42Z",
+  "updated_at": "2026-12-15T03:05:18Z",
   "items": [
     {
       "id": "codeopenfreedom",
@@ -148,19 +148,19 @@
       "description": "Panel flotante liviano que muestra CPU, GPU, RAM, VRAM y FPS en tiempo real sobre cualquier juego o aplicacion. Se puede usar en horizontal con tarjetas o en vertical estilo MSI Afterburner, es click-through y trae ventana de ajustes propia.",
       "icon": "https://raw.githubusercontent.com/lautarojessen59-create/laucraft-catalog/main/icons/overlay-perf.png",
       "category": "herramienta",
-      "version": "1.3.2",
-      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/overlay-perf-v1.3.2/overlay-perf-1.3.2.zip",
-      "sha256": "28afc3a8ed1aede70299b3a126f499829a946e7625846e7c71da379aa11f20ea",
+      "version": "1.4.0",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/overlay-perf-v1.4.0/overlay-perf-1.4.0.zip",
+      "sha256": "028ded1ce9dd5ff25b24979330bc8c8ffa177ab069b09c163a64e966f07a8e90",
       "install_type": "zip",
       "launch": "overlay-perf.exe",
       "requirements": [
         "Windows 10 u 11 (64 bits)",
         "Tarjeta grafica con DirectX 11"
       ],
-      "changelog": "- Arreglo: la preferencia de GPU dedicada ahora se separa bien de otros valores previos del juego en el registro. Si el juego tenía datos sin punto y coma final (por ejemplo Foo=1), antes quedaba pegado y ahora queda Foo=1;GpuPreference=2;. Al detener la sesión se restaura el valor original exacto.\n- Arreglo: la liberación de RAM ahora informa cuántos MB liberó de verdad. Antes aplicaba la liberación pero mostraba 'Nada para liberar' porque medía la memoria libre del sistema, que Windows reasigna con demora. Ahora mide el working set de cada proceso y el resumen muestra, por ejemplo, '2 apps en eficiencia - 259 MB liberados'.\n- Nuevo optimizador de la vista Rendimiento con 7 pasos reales (no solo cerrar apps): modo eficiencia EcoQoS en segundo plano, liberación de RAM, plan de energía alto rendimiento, prioridad HIGH + HighQoS para el juego, notificaciones y Game DVR apagados, y GPU dedicada más optimizaciones de pantalla completa.\n- Dos tratamientos según el proceso: 'Juego' (prioridad HIGH + HighQoS + I/O alta + memoria normal) y 'Fondo' (EcoQoS + prioridad IDLE + memoria reducida + working set liberado).\n- Dos casillas nuevas en la vista Rendimiento: 'Modo eficiencia' y 'Liberar RAM'.\n- Detección estricta de juego: solo juegos conocidos o del perfil; una ventana fullscreen genérica ya no inicia una sesión.\n- El juego activo nunca se cierra: todos los juegos conocidos (incluido Fortnite) quedan siempre protegidos, aunque la detección falle.\n- Al iniciar por auto-detección sin perfil no se cierran aplicaciones de fondo.\n- Cada cambio aplicado se anota en pending.ini (PID + hora de creación) y se restaura al detener la sesión o al arrancar el programa.\n- La preferencia de GPU (GpuPreference=2) y la desactivación de la optimización de pantalla completa se guardan por juego en el registro y aplican en el próximo inicio del juego.\n- El reinicio de configuración de Rendimiento también restablece las dos casillas nuevas.",
+      "changelog": "- Nuevo historial de sesiones: la vista Rendimiento tiene un boton Historial que guarda las ultimas 20 sesiones con fecha, juego, MB liberados, apps ajustadas, FPS promedio y 1% bajo, y duracion. Se puede borrar desde la misma vista.\n- Arreglo: la preferencia de GPU dedicada ahora se separa bien de otros valores previos del juego en el registro. Si el juego tenía datos sin punto y coma final (por ejemplo Foo=1), antes quedaba pegado y ahora queda Foo=1;GpuPreference=2;. Al detener la sesión se restaura el valor original exacto.\n- Arreglo: la liberación de RAM ahora informa cuántos MB liberó de verdad. Antes aplicaba la liberación pero mostraba 'Nada para liberar' porque medía la memoria libre del sistema, que Windows reasigna con demora. Ahora mide el working set de cada proceso y el resumen muestra, por ejemplo, '2 apps en eficiencia - 259 MB liberados'.\n- Nuevo optimizador de la vista Rendimiento con 7 pasos reales (no solo cerrar apps): modo eficiencia EcoQoS en segundo plano, liberación de RAM, plan de energía alto rendimiento, prioridad HIGH + HighQoS para el juego, notificaciones y Game DVR apagados, y GPU dedicada más optimizaciones de pantalla completa.\n- Dos tratamientos según el proceso: 'Juego' (prioridad HIGH + HighQoS + I/O alta + memoria normal) y 'Fondo' (EcoQoS + prioridad IDLE + memoria reducida + working set liberado).\n- Dos casillas nuevas en la vista Rendimiento: 'Modo eficiencia' y 'Liberar RAM'.\n- Detección estricta de juego: solo juegos conocidos o del perfil; una ventana fullscreen genérica ya no inicia una sesión.\n- El juego activo nunca se cierra: todos los juegos conocidos (incluido Fortnite) quedan siempre protegidos, aunque la detección falle.\n- Al iniciar por auto-detección sin perfil no se cierran aplicaciones de fondo.\n- Cada cambio aplicado se anota en pending.ini (PID + hora de creación) y se restaura al detener la sesión o al arrancar el programa.\n- La preferencia de GPU (GpuPreference=2) y la desactivación de la optimización de pantalla completa se guardan por juego en el registro y aplican en el próximo inicio del juego.\n- El reinicio de configuración de Rendimiento también restablece las dos casillas nuevas.",
       "author": "OFICINA-DO-BERG",
-      "size": 237791,
-      "updated_at": "2026-12-15T02:02:32Z"
+      "size": 247521,
+      "updated_at": "2026-12-15T03:05:18Z"
     },
     {
       "id": "jarvis",
