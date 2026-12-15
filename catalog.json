@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T03:13:40Z",
+  "updated_at": "2026-12-15T03:48:37Z",
   "items": [
     {
       "id": "codeopenfreedom",
@@ -168,9 +168,9 @@
       "description": "Asistente de voz con isla dinámica para Windows: vive escondido en el borde superior y aparece cuando decís «hey Jarvis». Contesta hablando con voz argentina (frases grabadas, sin internet) cuando le preguntás o algo falla; escucha en español rioplatense, abre apps y sitios, busca, controla volumen, brillo y música, toca botones o cuentas en la pantalla, manda mensajes de WhatsApp y prompts a OpenCode dictados por voz (siempre con confirmación), entiende varias órdenes en una sola frase y las hace en orden con una tira de progreso, deja 4 segundos de escucha para dictar más, divide la pantalla entre dos apps y pone ventanas en pantalla completa por voz.",
       "icon": "https://raw.githubusercontent.com/lautarojessen59-create/laucraft-catalog/main/icons/jarvis.png",
       "category": "herramienta",
-      "version": "0.11.0",
-      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/jarvis-v0.11.0/jarvis-0.11.0.zip",
-      "sha256": "2ad0a26878ec533dbceaa6738c0979661b4d295ed2c55c9fc993bee4ef8fbd84",
+      "version": "0.12.0",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/jarvis-v0.12.0/jarvis-0.12.0.zip",
+      "sha256": "c68c60df703537a5ae5263d1c5d4d501cfcf1472b5cbb89485b6b55f0578baca",
       "install_type": "zip",
       "launch": "jarvis.exe",
       "requirements": [
@@ -179,10 +179,10 @@
         "Microfono para hablarle",
         "Conexion a internet la primera vez (modelos de voz: 181 MB + 78 MB)"
       ],
-      "changelog": "- Jarvis contesta hablando, con voz argentina es-AR-TomasNeural: 26 frases embebidas en el ejecutable (519 KB), sin internet ni descargas extra.\n- Charla: «¿estás despierto?», «hola», «buen día», «¿cómo andás?», «¿quién sos?», «gracias» y «chau», con 2 o 3 respuestas que rotan.\n- Los errores también se avisan con la voz (micrófono, transcripción o acción fallida) y el aviso dura lo que dura la frase.\n- Mientras habla, la escucha continua queda en pausa para no escucharse a sí mismo; el atajo corta la frase y abre el micrófono.\n- Menú «Hablar las respuestas» y «Probar voz»; config.ini suma hablar y volumen_voz, y hay --sin-voz, --voz-prueba y --charla-prueba.\n- Verificado de punta a punta con un WAV: whisper entendió la pregunta, la isla mostró la respuesta y el audio sonó completo.",
+      "changelog": "- Rediseño visual completo estilo iOS: isla negra pura, esquinas continuas, tipografía Segoe UI Variable y acentos systemBlue.\n- El panel de sistema suma reloj con esfera analógica, hora digital, fecha y tarjeta de calendario en vivo.\n- Brillo y volumen en filas redondeadas, sliders que se apagan si el equipo no los permite, switch de silencio y botones Cerrar/Todas.\n- Notificaciones, confirmaciones, reproductor y tira de comandos con el mismo estilo; los textos largos terminan en «…».\n- Batería real en el panel y repintado por reloj: el minuto en reposo y el segundo en el panel expandido.",
       "author": "Lautaro",
-      "size": 1625562,
-      "updated_at": "2026-12-15T03:13:40Z"
+      "size": 1629183,
+      "updated_at": "2026-12-15T03:48:37Z"
     }
   ]
 }
