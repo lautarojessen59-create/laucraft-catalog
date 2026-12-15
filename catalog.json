@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T04:11:31Z",
+  "updated_at": "2026-12-15T04:38:11Z",
   "items": [
     {
       "id": "codeopenfreedom",
@@ -168,9 +168,9 @@
       "description": "Asistente de voz con isla dinámica para Windows: vive escondido en el borde superior y aparece cuando decís «hey Jarvis». Contesta hablando con voz argentina (frases grabadas, sin internet) cuando le preguntás o algo falla; escucha en español rioplatense, abre apps y sitios, busca, controla volumen, brillo y música, toca botones o cuentas en la pantalla, manda mensajes de WhatsApp y prompts a OpenCode dictados por voz (siempre con confirmación), entiende varias órdenes en una sola frase y las hace en orden con una tira de progreso, deja 4 segundos de escucha para dictar más, divide la pantalla entre dos apps y pone ventanas en pantalla completa por voz.",
       "icon": "https://raw.githubusercontent.com/lautarojessen59-create/laucraft-catalog/main/icons/jarvis.png",
       "category": "herramienta",
-      "version": "0.13.0",
-      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/jarvis-v0.13.0/jarvis-0.13.0.zip",
-      "sha256": "3b8069560c048a106e7b5f778b46ed6e94bec9e7f21ad5188f9f4cc2caf00389",
+      "version": "0.14.0",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/jarvis-v0.14.0/jarvis-0.14.0.zip",
+      "sha256": "a9683372da1f8d914cf0650bdacfbc92ac1767d44e469d0872eb6c42f3066318",
       "install_type": "zip",
       "launch": "jarvis.exe",
       "requirements": [
@@ -179,10 +179,10 @@
         "Microfono para hablarle",
         "Conexion a internet la primera vez (modelos de voz: 181 MB + 78 MB)"
       ],
-      "changelog": "- Clic fuera, cierre inmediato: con el panel del sistema, el reproductor, la bandeja, el plan o una pregunta abiertos, un clic en cualquier otro lado cierra la isla y el clic sigue en la otra aplicaci?n.\n- Preguntas con tiempo: las tarjetas de confirmaci?n (??Mando este mensaje??, ??Me lo repet?s??) se cierran solas a los 10 segundos si nadie contesta.\n- La frase hablada no se corta, y pasar el puntero o tocar la tarjeta renueva el plazo.\n- La tarjeta que se cierra sola descarta el mensaje preparado sin traer WhatsApp al frente ni quitar el foco.",
+      "changelog": "- Apertura animada: al llamar a Jarvis (voz, atajo, bandeja o Laucraft) la isla crece desde arriba con un resorte y un fundido corto, sin aparecer de golpe.\n- Cierre animado: se encoge y se desvanece antes de esconderse; si la volvés a llamar mientras se cierra, retoma desde donde estaba y vuelve a crecer.\n- Pantalla de bienvenida: la primera vez muestra «Hola, soy Jarvis» con tres pasos animados (decir «hey Jarvis», pedir lo que quieras, mirar y confirmar), ejemplos y los botones «Probar ahora» y «Listo».\n- Se cierra sola a los 32 segundos si nadie la toca, con un clic fuera o con «Listo»; se reabre desde la bandeja en «Cómo funciona».\n- Abrir desde Laucraft ahora muestra la isla con animación y se vuelve a dormir sola. config.ini suma bienvenida=1/0.",
       "author": "Lautaro",
-      "size": 1631708,
-      "updated_at": "2026-12-15T04:11:31Z"
+      "size": 1636907,
+      "updated_at": "2026-12-15T04:38:11Z"
     }
   ]
 }
