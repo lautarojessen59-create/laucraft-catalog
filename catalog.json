@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T03:05:18Z",
+  "updated_at": "2026-12-15T03:13:40Z",
   "items": [
     {
       "id": "codeopenfreedom",
@@ -165,12 +165,12 @@
     {
       "id": "jarvis",
       "name": "Jarvis",
-      "description": "Asistente de voz con isla dinamica para Windows: vive escondido en el borde superior y aparece cuando decis «hey Jarvis». Escucha en espanol rioplatense, abre apps y sitios, busca, controla volumen, brillo y musica, toca botones o cuentas en la pantalla, manda mensajes de WhatsApp y prompts a OpenCode dictados por voz (siempre con confirmacion), entiende varias ordenes en una sola frase y las hace en orden con una tira de progreso, deja 4 segundos de escucha para dictar mas, divide la pantalla entre dos apps y pone ventanas en pantalla completa por voz.",
+      "description": "Asistente de voz con isla dinámica para Windows: vive escondido en el borde superior y aparece cuando decís «hey Jarvis». Contesta hablando con voz argentina (frases grabadas, sin internet) cuando le preguntás o algo falla; escucha en español rioplatense, abre apps y sitios, busca, controla volumen, brillo y música, toca botones o cuentas en la pantalla, manda mensajes de WhatsApp y prompts a OpenCode dictados por voz (siempre con confirmación), entiende varias órdenes en una sola frase y las hace en orden con una tira de progreso, deja 4 segundos de escucha para dictar más, divide la pantalla entre dos apps y pone ventanas en pantalla completa por voz.",
       "icon": "https://raw.githubusercontent.com/lautarojessen59-create/laucraft-catalog/main/icons/jarvis.png",
       "category": "herramienta",
-      "version": "0.10.0",
-      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/jarvis-v0.10.0/jarvis-0.10.0.zip",
-      "sha256": "d351cb4927cfaf08d75edad8747e873b2d0ad49f520722a0ecc0a4611e2beabe",
+      "version": "0.11.0",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/jarvis-v0.11.0/jarvis-0.11.0.zip",
+      "sha256": "2ad0a26878ec533dbceaa6738c0979661b4d295ed2c55c9fc993bee4ef8fbd84",
       "install_type": "zip",
       "launch": "jarvis.exe",
       "requirements": [
@@ -179,10 +179,10 @@
         "Microfono para hablarle",
         "Conexion a internet la primera vez (modelos de voz: 181 MB + 78 MB)"
       ],
-      "changelog": "- Pantalla completa por voz: «abrí YouTube en pantalla completa», «maximizá la ventana» y «salí de pantalla completa» maximizan o restauran la ventana real.\n- La primera orden se ejecuta apenas se reconoce, sin esperar los 4 segundos; la ventana de escucha sigue abierta para sumar más órdenes.\n- El panel crece solo según la cantidad de pasos y el largo del texto, pasa a modo íconos con muchas órdenes y los avisos largos ya no se cortan.\n- Nueva prueba --aviso-prueba para revisar avisos largos sin voz.",
+      "changelog": "- Jarvis contesta hablando, con voz argentina es-AR-TomasNeural: 26 frases embebidas en el ejecutable (519 KB), sin internet ni descargas extra.\n- Charla: «¿estás despierto?», «hola», «buen día», «¿cómo andás?», «¿quién sos?», «gracias» y «chau», con 2 o 3 respuestas que rotan.\n- Los errores también se avisan con la voz (micrófono, transcripción o acción fallida) y el aviso dura lo que dura la frase.\n- Mientras habla, la escucha continua queda en pausa para no escucharse a sí mismo; el atajo corta la frase y abre el micrófono.\n- Menú «Hablar las respuestas» y «Probar voz»; config.ini suma hablar y volumen_voz, y hay --sin-voz, --voz-prueba y --charla-prueba.\n- Verificado de punta a punta con un WAV: whisper entendió la pregunta, la isla mostró la respuesta y el audio sonó completo.",
       "author": "Lautaro",
-      "size": 1230371,
-      "updated_at": "2026-12-15T02:33:42Z"
+      "size": 1625562,
+      "updated_at": "2026-12-15T03:13:40Z"
     }
   ]
 }
