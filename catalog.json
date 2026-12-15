@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T06:17:38Z",
+  "updated_at": "2026-12-15T20:27:20Z",
   "items": [
     {
       "id": "codeopenfreedom",
@@ -8,9 +8,9 @@
       "description": "Capa de conectividad y reintento para OpenCode CLI: detecta límites de uso, rota la salida de Cloudflare WARP y retoma la conversación con el mismo modelo o con otro modelo gratuito.",
       "icon": "https://raw.githubusercontent.com/lautarojessen59-create/laucraft-catalog/main/icons/codeopenfreedom.png",
       "category": "herramienta",
-      "version": "1.1.0",
-      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/codeopenfreedom-v1.1.0/codeopenfreedom-1.1.0.zip",
-      "sha256": "0f8b42ad6d3d67db912b6bb5f70706d4d7f3388a3e9c579a3a0ae8e960702656",
+      "version": "1.2.0",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/codeopenfreedom-v1.2.0/codeopenfreedom-1.2.0.zip",
+      "sha256": "36218928391e3eac9325c78ca7ed719c472077e0094f64eaf5de27c56bcc4400",
       "install_type": "zip",
       "launch": "INICIAR.bat",
       "requirements": [
@@ -18,10 +18,10 @@
         "Python 3.8 o superior",
         "Cloudflare WARP instalado"
       ],
-      "changelog": "- El modelo queda fijo en opencode/deepseek-v4.1-flash-free: si una sesion pausada usaba otro, se retoma con el fijo (el -m explicito lo cambia en la sesion).\n- La caceria de IP ya no tiene tope: sigue rotando WARP hasta que una ruta acepte el modelo (hunt_max 0).\n- Si Cloudflare bloquea por rotar demasiado, cierra WARP por completo, espera 10 minutos y reintenta hasta dar con una IP que funcione.\n- El \"continue\" ahora se envia de verdad: despues del run se verifica en la base local que quedo como mensaje del usuario y se reenvia hasta 3 veces; si sigue en el rascunho devuelve not_sent y la sesion no se da por retomada.\n- Se desactivo el cambio automatico a un modelo mas chico (model_switch_fallback apagado por defecto).",
+      "changelog": "- El entorno virtual, el idioma elegido y la carpeta de trabajo ahora viven en una carpeta propia del usuario (%LOCALAPPDATA%\\CodeOpenFreedom en Windows, ~/.local/share/codeopenfreedom en Linux).\n- Con eso Laucraft ya puede reemplazar la carpeta de la app al actualizar: antes un proceso abierto adentro hacia fallar la actualizacion con \"os error 32\".\n- Si el launcher se abre desde un proyecto real, respeta esa carpeta; si se abre desde la instalacion, usa la carpeta de trabajo del usuario.\n- El idioma guardado en la ubicacion vieja se migra solo: se lee primero la nueva y despues la de la instalacion.\n- Los lanzadores (.bat y .sh) crean y usan el venv en la carpeta del usuario, y el paquete de CachyOS tambien.",
       "author": "OFICINA-DO-BERG",
-      "size": 375080,
-      "updated_at": "2026-12-15T06:17:38Z"
+      "size": 379973,
+      "updated_at": "2026-12-15T20:27:20Z"
     },
     {
       "id": "opencode-infinite",
