@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T05:25:06Z",
+  "updated_at": "2026-12-15T06:17:38Z",
   "items": [
     {
       "id": "codeopenfreedom",
@@ -8,9 +8,9 @@
       "description": "Capa de conectividad y reintento para OpenCode CLI: detecta límites de uso, rota la salida de Cloudflare WARP y retoma la conversación con el mismo modelo o con otro modelo gratuito.",
       "icon": "https://raw.githubusercontent.com/lautarojessen59-create/laucraft-catalog/main/icons/codeopenfreedom.png",
       "category": "herramienta",
-      "version": "1.0.2",
-      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/codeopenfreedom-v1.0.2/codeopenfreedom-1.0.2.zip",
-      "sha256": "15075334041f38d06865dcebec68a73b6c24e986328558e239d087d51134796e",
+      "version": "1.1.0",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/codeopenfreedom-v1.1.0/codeopenfreedom-1.1.0.zip",
+      "sha256": "0f8b42ad6d3d67db912b6bb5f70706d4d7f3388a3e9c579a3a0ae8e960702656",
       "install_type": "zip",
       "launch": "INICIAR.bat",
       "requirements": [
@@ -18,10 +18,10 @@
         "Python 3.8 o superior",
         "Cloudflare WARP instalado"
       ],
-      "changelog": "- Detecta la cuota agotada tambien cuando el error llega como FreeUsageLimitError sin mensaje: antes lo tomaba por roto y no rotaba.\n- Reconoce el limite aunque el log traiga espacios de mas entre palabras.\n- La ayuda respeta el idioma: el titulo ya no queda fijo en portugues.\n- En Linux el menu ya no se cuelga al drenar teclas con la entrada cerrada (EOF).\n- Compara bien las direcciones IPv4 mapeadas: dos IPs distintas ya no parecen la misma y la rotacion se valida de verdad.\n- Suite de pruebas ampliada: la cobertura medida sube del 69% al 99%.",
+      "changelog": "- El modelo queda fijo en opencode/deepseek-v4.1-flash-free: si una sesion pausada usaba otro, se retoma con el fijo (el -m explicito lo cambia en la sesion).\n- La caceria de IP ya no tiene tope: sigue rotando WARP hasta que una ruta acepte el modelo (hunt_max 0).\n- Si Cloudflare bloquea por rotar demasiado, cierra WARP por completo, espera 10 minutos y reintenta hasta dar con una IP que funcione.\n- El \"continue\" ahora se envia de verdad: despues del run se verifica en la base local que quedo como mensaje del usuario y se reenvia hasta 3 veces; si sigue en el rascunho devuelve not_sent y la sesion no se da por retomada.\n- Se desactivo el cambio automatico a un modelo mas chico (model_switch_fallback apagado por defecto).",
       "author": "OFICINA-DO-BERG",
-      "size": 370234,
-      "updated_at": "2026-12-13T04:41:56Z"
+      "size": 375080,
+      "updated_at": "2026-12-15T06:17:38Z"
     },
     {
       "id": "opencode-infinite",
