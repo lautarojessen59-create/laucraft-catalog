@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T20:27:20Z",
+  "updated_at": "2026-12-16T03:11:07Z",
   "items": [
     {
       "id": "codeopenfreedom",
@@ -168,9 +168,9 @@
       "description": "Asistente de voz con isla dinámica para Windows: vive escondido en el borde superior y aparece cuando decís «hey Jarvis». Contesta hablando con voz argentina (frases grabadas, sin internet) cuando le preguntás o algo falla; escucha en español rioplatense, abre apps y sitios, busca, controla volumen, brillo y música, toca botones o cuentas en la pantalla, manda mensajes de WhatsApp y prompts a OpenCode dictados por voz (siempre con confirmación), entiende varias órdenes en una sola frase y las hace en orden con una tira de progreso, deja 4 segundos de escucha para dictar más, divide la pantalla entre dos apps y pone ventanas en pantalla completa por voz.",
       "icon": "https://raw.githubusercontent.com/lautarojessen59-create/laucraft-catalog/main/icons/jarvis.png",
       "category": "herramienta",
-      "version": "0.16.0",
-      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/jarvis-v0.16.0/jarvis-0.16.0.zip",
-      "sha256": "64a65254e33467bc31a07c1f9546f2f67bd9a2380da866e75f6cdbfdae4a7058",
+      "version": "0.17.0",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/jarvis-v0.17.0/jarvis-0.17.0.zip",
+      "sha256": "00e58654ec4ebeea01af381193afa3561e9b6b638b7ae4a2fd5a8dba3c87937e",
       "install_type": "zip",
       "launch": "jarvis.exe",
       "requirements": [
@@ -179,10 +179,10 @@
         "Microfono para hablarle",
         "Conexion a internet la primera vez (modelos de voz: 181 MB + 78 MB)"
       ],
-      "changelog": "- Panel de ancho dinámico: la tira de comandos ya no reserva 500 puntos fijos; mide lo que ocupan los indicadores más 20 de margen a cada lado (240 con dos) y crece al sumar órdenes, con el tope de la pantalla.\n- Encabezado medido: «Listo» y la nota de la derecha («No escuché nada», «2 DE 3») se miden con la tipografía real y no se pisan ni dejan franjas negras vacías.\n- Los indicadores siguen centrados, la barra verde va de margen a margen y la escucha de 4 segundos queda igual.",
+      "changelog": "- Cartel de primera vez renovado: además de los tres pasos, suma la tarjeta «Para tener en cuenta» con los límites reales (micrófono, 259 MB de modelos la primera vez, todo local, no toca juegos ni ventanas con captura bloqueada, no manda mensajes sin confirmación).\n- Sigue apareciendo una sola vez; se reabre desde el menú de la bandeja en «Cómo funciona».\n- El texto vive en src/welcome_text.h y se actualiza junto con el LEEME en cada versión que cambia una capacidad.",
       "author": "Lautaro",
-      "size": 1654108,
-      "updated_at": "2026-12-15T05:25:06Z"
+      "size": 1655442,
+      "updated_at": "2026-12-16T03:11:07Z"
     }
   ]
 }
