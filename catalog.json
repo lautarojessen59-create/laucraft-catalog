@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T03:48:07Z",
+  "updated_at": "2026-12-16T04:21:15Z",
   "items": [
     {
       "id": "codeopenfreedom",
@@ -165,12 +165,12 @@
     {
       "id": "jarvis",
       "name": "Jarvis",
-      "description": "Asistente de voz con isla dinámica para Windows: vive escondido en el borde superior y aparece cuando decís «hey Jarvis». Contesta hablando con una voz grave y natural (frases grabadas, sin internet) cuando le preguntás o algo falla; escucha en español rioplatense, abre apps y sitios, busca, controla volumen, brillo y música, toca botones o cuentas en la pantalla, manda mensajes de WhatsApp y prompts a OpenCode dictados por voz (siempre con confirmación), entiende varias órdenes en una sola frase y las hace en orden con una tira de progreso, deja 4 segundos de escucha para dictar más, divide la pantalla entre dos apps y pone ventanas en pantalla completa por voz.",
+      "description": "Asistente de voz con isla dinámica para Windows: vive escondido en el borde superior y aparece cuando decís «hey Jarvis». Contesta hablando con una voz joven y natural, sin tono de mayordomo (frases grabadas, sin internet) cuando le preguntás o algo falla; escucha en español rioplatense, abre apps y sitios, busca, controla volumen, brillo y música, toca botones o cuentas en la pantalla, manda mensajes de WhatsApp y prompts a OpenCode dictados por voz (siempre con confirmación), entiende varias órdenes en una sola frase y las hace en orden con una tira de progreso, deja 4 segundos de escucha para dictar más, divide la pantalla entre dos apps y pone ventanas en pantalla completa por voz.",
       "icon": "https://raw.githubusercontent.com/lautarojessen59-create/laucraft-catalog/main/icons/jarvis.png",
       "category": "herramienta",
-      "version": "0.18.0",
-      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/jarvis-v0.18.0/jarvis-0.18.0.zip",
-      "sha256": "f4b4b7fa8a08dd5c4880fa071d11aac203609bb84045a8f8326d7f6e165f32e3",
+      "version": "0.19.0",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/jarvis-v0.19.0/jarvis-0.19.0.zip",
+      "sha256": "4cd484e3e8208f14813de5a22c4283df9d0532c46d5d8fa3c98e018f7eed9838",
       "install_type": "zip",
       "launch": "jarvis.exe",
       "requirements": [
@@ -179,10 +179,10 @@
         "Microfono para hablarle",
         "Conexion a internet la primera vez (modelos de voz: 181 MB + 78 MB)"
       ],
-      "changelog": "- Voz nueva: Kokoro (em_santa), grave y pausada, en lugar de la voz de Tomás. Las 26 frases se generaron offline y siguen grabadas dentro del ejecutable.\n- Volumen parejo: cada frase se recorta y se normaliza al mismo nivel.\n- Escucha más sensible: no hace falta hablar fuerte; el detector abre con umbrales más bajos.\n- Reconocimiento: búsqueda por haz 5 automática en small y un prompt con todo el vocabulario de apps y comandos.\n- Banco de 15 comandos con ruido y voz floja: de 6/15 a 10/15 acciones correctas; en limpio sigue 15/15, en unos 0,8 s por comando.",
+      "changelog": "- Voz nueva: Kokoro em_alex, joven y natural, en lugar de em_santa. Las 26 frases se regeneraron offline con pausa entre oraciones y volumen parejo, y siguen grabadas dentro del ejecutable.\n- Registro nuevo: sin «señor» ni usted. Habla como una persona: «Siempre despierto. Ni cuando duermo me apago del todo», «Bien, sin dramas. ¿Vos qué contás?».\n- Ritmo más calmo: velocidad 0.93 y 140 ms de silencio entre oraciones.\n- Verificación con whisper medium: 20/26 exactas y el resto diferencias de puntuación o sinónimos.",
       "author": "Lautaro",
-      "size": 1608666,
-      "updated_at": "2026-12-16T03:48:07Z"
+      "size": 1618459,
+      "updated_at": "2026-12-16T04:21:15Z"
     }
   ]
 }
