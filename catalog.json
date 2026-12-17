@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-17T20:44:48Z",
+  "updated_at": "2026-12-17T22:56:33Z",
   "items": [
     {
       "id": "codeopenfreedom",
@@ -181,6 +181,27 @@
       "author": "Lautaro",
       "size": 502338,
       "updated_at": "2026-12-17T17:43:45Z"
+    },
+    {
+      "id": "clipforge",
+      "name": "ClipForge",
+      "description": "Grabador de clips ultraliviano para Windows: mantiene en memoria los últimos segundos de pantalla y audio y, con un atajo global (Ctrl+Alt+F10), guarda el clip al instante, sin OBS ni overlay. Bandeja del sistema, biblioteca de clips, 30/60 fps y codificación por GPU (AMD AMF, NVIDIA NVENC) o CPU; incluye FFmpeg.",
+      "icon": "https://raw.githubusercontent.com/lautarojessen59-create/laucraft-catalog/main/icons/clipforge.png",
+      "category": "app",
+      "version": "1.0.0",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/clipforge-v1.0.0/clipforge-1.0.0.zip",
+      "sha256": "617bd45d69ef56e2a96a803a1d4513c875f233be63586106af6258ab0a5ed7f6",
+      "install_type": "zip",
+      "launch": "ClipForge.exe",
+      "requirements": [
+        "Windows 10 u 11 (x64)",
+        "FFmpeg incluido en el paquete",
+        "GPU AMD o NVIDIA para acelerar; si no hay, CPU (x264)"
+      ],
+      "changelog": "- Primera versión publicada.\n- Buffer retroactivo de 15 a 180 s (60 s por defecto) y guardado instantáneo con el atajo global Ctrl+Alt+F10 (configurable), sin OBS ni overlay.\n- Captura por Desktop Duplication (ddagrab) a 30/60 fps; H.264 por AMD AMF, NVIDIA NVENC o Media Foundation con respaldo automático en CPU x264; 3 niveles de calidad y selección de monitor.\n- Audio del sistema por WASAPI loopback (48 kHz estéreo) mezclado en el MP4 como AAC, opcional.\n- Ventana con biblioteca de clips (reproducir, carpeta, borrar con confirmación) y ajustes; se oculta a la bandeja con la X o el botón Ocultar.\n- Bandeja con clic izquierdo para mostrar y menú contextual (Guardar, Mostrar, Abrir carpeta, Detener/Iniciar buffer, Salir).\n- Instancia única, arranque silencioso con Windows (--autostart), FFmpeg 9.1 Essentials incluido e icono propio.",
+      "author": "Lautaro",
+      "size": 44320184,
+      "updated_at": "2026-12-17T22:56:33Z"
     }
   ]
 }
