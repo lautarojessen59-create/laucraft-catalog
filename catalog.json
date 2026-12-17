@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T04:21:15Z",
+  "updated_at": "2026-12-17T16:31:27Z",
   "items": [
     {
       "id": "codeopenfreedom",
@@ -77,9 +77,9 @@
       "description": "Botón de micrófono para OpenCode Desktop con transcripción local por whisper.cpp: graba, transcribe sin internet y deja el texto en el composer.",
       "icon": "https://raw.githubusercontent.com/lautarojessen59-create/laucraft-catalog/main/icons/opencode-dictado.png",
       "category": "herramienta",
-      "version": "1.0.0",
-      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/opencode-dictado-v1.0.0/opencode-dictado-1.0.0.zip",
-      "sha256": "725c47129475912ac5fe86302c0c0bc1f566bcebbf7452c29b90962576a8aef0",
+      "version": "1.0.1",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/opencode-dictado-v1.0.1/opencode-dictado-1.0.1.zip",
+      "sha256": "919c867b023fd61e2b2f6b73c4efc125987fda73619dfa7effe96e39e1071ba5",
       "install_type": "script",
       "launch": "abrir-dictado.cmd",
       "requirements": [
@@ -90,10 +90,10 @@
         "3 GB libres en disco",
         "Internet en la primera apertura (dependencias de ~1.100 MB)"
       ],
-      "changelog": "- Primera versión publicada en Laucraft.\n- Paquete liviano: modelos y binarios se descargan en la primera apertura.\n- Incluye reparador del parche, plugin de arranque y restaurador del OpenCode original.",
+      "changelog": "- 1.0.1: el modelo de whisper se carga solo al dictar y se descarga tras 60 segundos sin uso (libera ~1 GB de RAM); opción idleUnloadSeconds en config.json. Corrige el arranque del servicio al iniciar sesión.\n- 1.0.0: primera versión publicada en Laucraft. Botón de micrófono con transcripción local, paquete liviano que descarga dependencias en la primera apertura, reparador del parche, plugin de arranque y restaurador del OpenCode original.",
       "author": "Lautaro",
-      "size": 28114,
-      "updated_at": "2026-12-12T18:48:45Z",
+      "size": 29460,
+      "updated_at": "2026-12-17T16:31:27Z",
       "scripts": [
         "instalar.cmd"
       ]
