@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-17T16:31:27Z",
+  "updated_at": "2026-12-17T17:21:33Z",
   "items": [
     {
       "id": "codeopenfreedom",
@@ -8,9 +8,9 @@
       "description": "Capa de conectividad y reintento para OpenCode CLI: detecta límites de uso, rota la salida de Cloudflare WARP y retoma la conversación con el mismo modelo o con otro modelo gratuito.",
       "icon": "https://raw.githubusercontent.com/lautarojessen59-create/laucraft-catalog/main/icons/codeopenfreedom.png",
       "category": "herramienta",
-      "version": "1.2.0",
-      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/codeopenfreedom-v1.2.0/codeopenfreedom-1.2.0.zip",
-      "sha256": "36218928391e3eac9325c78ca7ed719c472077e0094f64eaf5de27c56bcc4400",
+      "version": "1.3.0",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/codeopenfreedom-v1.3.0/codeopenfreedom-1.3.0.zip",
+      "sha256": "8a73521bc992c01377e531c8e09756e565f26efd061c788af4203eddd566d6e1",
       "install_type": "zip",
       "launch": "INICIAR.bat",
       "requirements": [
@@ -18,10 +18,10 @@
         "Python 3.8 o superior",
         "Cloudflare WARP instalado"
       ],
-      "changelog": "- El entorno virtual, el idioma elegido y la carpeta de trabajo ahora viven en una carpeta propia del usuario (%LOCALAPPDATA%\\CodeOpenFreedom en Windows, ~/.local/share/codeopenfreedom en Linux).\n- Con eso Laucraft ya puede reemplazar la carpeta de la app al actualizar: antes un proceso abierto adentro hacia fallar la actualizacion con \"os error 32\".\n- Si el launcher se abre desde un proyecto real, respeta esa carpeta; si se abre desde la instalacion, usa la carpeta de trabajo del usuario.\n- El idioma guardado en la ubicacion vieja se migra solo: se lee primero la nueva y despues la de la instalacion.\n- Los lanzadores (.bat y .sh) crean y usan el venv en la carpeta del usuario, y el paquete de CachyOS tambien.",
+      "changelog": "- La app pasa a ser solo en español: se elimina el selector de idioma y la configuración migra a español.\n- Modo desatendido (always_on): el flujo automático ya no se pausa por reconexiones seguidas y reintenta hasta reconectar.\n- Autoarranque al abrir: conecta WARP y abre OpenCode solo; --menu lo desactiva.\n- Al arrancar, el monitor revisa el log reciente por si ya había un corte.\n- Documentación consolidada en español (se quitan README.es.md y README.pt-BR.md).",
       "author": "OFICINA-DO-BERG",
-      "size": 379973,
-      "updated_at": "2026-12-15T20:27:20Z"
+      "size": 368451,
+      "updated_at": "2026-12-17T17:21:33Z"
     },
     {
       "id": "opencode-infinite",
