@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-17T17:39:47Z",
+  "updated_at": "2026-12-17T17:43:45Z",
   "items": [
     {
       "id": "codeopenfreedom",
@@ -183,6 +183,26 @@
       "author": "Lautaro",
       "size": 1618459,
       "updated_at": "2026-12-16T04:21:15Z"
+    },
+    {
+      "id": "whatsapp-rust",
+      "name": "WhatsApp Rust",
+      "description": "Cliente ultraliviano para WhatsApp Web: ventana nativa en Rust con WebView2 que abre en menos de 1 segundo, se oculta en la bandeja con Ctrl+Alt+W y arranca con Windows sin mostrar ninguna ventana.",
+      "icon": "https://raw.githubusercontent.com/lautarojessen59-create/laucraft-catalog/main/icons/whatsapp-rust.png",
+      "category": "app",
+      "version": "1.0.0",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/whatsapp-rust-v1.0.0/whatsapp-rust-1.0.0.zip",
+      "sha256": "ceb0483357c6f09438f1f02c1eda2851a3686d18209b381e65506883d79bbd0e",
+      "install_type": "zip",
+      "launch": "wsprust.exe",
+      "requirements": [
+        "Windows 10 u 11",
+        "Microsoft Edge WebView2 Runtime (incluido en Windows 11)"
+      ],
+      "changelog": "- Primera versión publicada.\n- Ventana nativa en Rust con WebView2: pantalla de carga instantánea (~0,2 s) y WhatsApp Web lista en ~0,9 s.\n- Se oculta a la bandeja con Ctrl+Alt+W o con la X y sigue recibiendo mensajes; consume menos RAM oculta.\n- Arranque con Windows en silencio (--autostart), instancia única, sesión persistente y zoom.",
+      "author": "Lautaro",
+      "size": 502338,
+      "updated_at": "2026-12-17T17:43:45Z"
     }
   ]
 }
