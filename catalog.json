@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-17T18:42:14Z",
+  "updated_at": "2026-12-17T20:44:48Z",
   "items": [
     {
       "id": "codeopenfreedom",
@@ -77,9 +77,9 @@
       "description": "Botón de micrófono para OpenCode Desktop con transcripción local por whisper.cpp: graba, transcribe sin internet y deja el texto en el composer.",
       "icon": "https://raw.githubusercontent.com/lautarojessen59-create/laucraft-catalog/main/icons/opencode-dictado.png",
       "category": "herramienta",
-      "version": "1.0.2",
-      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/opencode-dictado-v1.0.2/opencode-dictado-1.0.2.zip",
-      "sha256": "5edf37953df139ab1465076d5cd95b2d8ef5830aa6aacb63d13a52fbf15a5522",
+      "version": "1.1.0",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/opencode-dictado-v1.1.0/opencode-dictado-1.1.0.zip",
+      "sha256": "620fbbfc2f7b3e0b6775641caa51503f36c5e253a7a18eb5f052a7001e45a278",
       "install_type": "script",
       "launch": "abrir-dictado.cmd",
       "requirements": [
@@ -87,13 +87,13 @@
         "OpenCode Desktop instalado",
         "Node.js 18 o superior",
         "Micrófono configurado en Windows",
-        "3 GB libres en disco",
-        "Internet en la primera apertura (dependencias de ~1.100 MB)"
+        "2 GB libres en disco",
+        "Internet en la primera apertura (dependencias de ~400 MB)"
       ],
-      "changelog": "- 1.0.2: compatible con OpenCode Desktop 2.6 o superior mediante un plugin oficial de OpenCode (plugin-gui) que instala el botón en la carpeta de datos; las versiones anteriores siguen usando el parche de app.asar. El instalador detecta el formato y ya no falla cuando no existe resources\\app.asar; restaurar-opencode.cmd quita el plugin en 2.6+.\n- 1.0.1: el modelo de whisper se carga solo al dictar y se descarga tras 60 segundos sin uso (libera ~1 GB de RAM); opción idleUnloadSeconds en config.json. Corrige el arranque del servicio al iniciar sesión.\n- 1.0.0: primera versión publicada en Laucraft. Botón de micrófono con transcripción local, paquete liviano que descarga dependencias en la primera apertura, reparador del parche, plugin de arranque y restaurador del OpenCode original.",
+      "changelog": "- 1.1.0: modelo small q5_1 por defecto (~550 MB de RAM y 4 hilos en vez de ~1 GB y 16), descarga solo el modelo configurado (~400 MB la primera vez), idleUnloadSeconds 15 s y whisper en prioridad baja; config.json acepta model (small/base/large), threads y lowPriority.\n- 1.0.2: compatible con OpenCode Desktop 2.6 o superior mediante un plugin oficial de OpenCode (plugin-gui) que instala el botón en la carpeta de datos; las versiones anteriores siguen usando el parche de app.asar. El instalador detecta el formato y ya no falla cuando no existe resources\\app.asar; restaurar-opencode.cmd quita el plugin en 2.6+.\n- 1.0.1: el modelo de whisper se carga solo al dictar y se descarga tras 60 segundos sin uso (libera ~1 GB de RAM); opción idleUnloadSeconds en config.json. Corrige el arranque del servicio al iniciar sesión.\n- 1.0.0: primera versión publicada en Laucraft. Botón de micrófono con transcripción local, paquete liviano que descarga dependencias en la primera apertura, reparador del parche, plugin de arranque y restaurador del OpenCode original.",
       "author": "Lautaro",
-      "size": 38560,
-      "updated_at": "2026-12-17T18:42:14Z",
+      "size": 40616,
+      "updated_at": "2026-12-17T20:44:48Z",
       "scripts": [
         "instalar.cmd"
       ]
