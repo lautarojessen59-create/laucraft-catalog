@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-17T17:43:45Z",
+  "updated_at": "2026-12-17T17:47:20Z",
   "items": [
     {
       "id": "codeopenfreedom",
@@ -119,28 +119,6 @@
       "author": "Lautaro",
       "size": 97961,
       "updated_at": "2026-12-17T17:39:47Z"
-    },
-    {
-      "id": "whatsapp-desktop-tweaks",
-      "name": "WhatsApp Desktop Tweaks",
-      "description": "Panel de chats autooculto y ajustes de interfaz para WhatsApp Desktop (MSIX/WebView2), sin modificar los archivos firmados de la app.",
-      "icon": "https://raw.githubusercontent.com/lautarojessen59-create/laucraft-catalog/main/icons/whatsapp-desktop-tweaks.png?3",
-      "category": "mod",
-      "version": "1.0.0",
-      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/whatsapp-desktop-tweaks-v1.0.0/whatsapp-desktop-tweaks-1.0.0.zip",
-      "sha256": "86152362a383e16f336dbb28a2e165816f5d0588adf68ab71b6b129190df9f06",
-      "install_type": "zip",
-      "launch": "INICIAR.cmd",
-      "requirements": [
-        "Windows 10 u 11",
-        "WhatsApp Desktop instalado desde la Microsoft Store",
-        "Node.js 18 o superior",
-        "PowerShell 5.1"
-      ],
-      "changelog": "- Primera versión publicada en Laucraft.\n- Panel de chats deslizante, dock, fijado y autoocultado.\n- Logs y estado fuera de la carpeta instalada para no bloquear actualizaciones.\n- Menú INICIAR.cmd con instalar, diagnóstico y desinstalar.",
-      "author": "Lautaro",
-      "size": 554144,
-      "updated_at": "2026-12-13T02:47:12Z"
     },
     {
       "id": "overlay-perf",
