@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-18T00:10:06Z",
+  "updated_at": "2026-12-18T01:34:42Z",
   "items": [
     {
       "id": "codeopenfreedom",
@@ -8,9 +8,9 @@
       "description": "Capa de conectividad y reintento para OpenCode CLI: detecta límites de uso, rota la salida de Cloudflare WARP y retoma la conversación con el mismo modelo o con otro modelo gratuito.",
       "icon": "https://raw.githubusercontent.com/lautarojessen59-create/laucraft-catalog/main/icons/codeopenfreedom.png",
       "category": "herramienta",
-      "version": "1.3.0",
-      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/codeopenfreedom-v1.3.0/codeopenfreedom-1.3.0.zip",
-      "sha256": "8a73521bc992c01377e531c8e09756e565f26efd061c788af4203eddd566d6e1",
+      "version": "1.3.1",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/codeopenfreedom-v1.3.1/codeopenfreedom-1.3.1.zip",
+      "sha256": "d6df8865f1568ea29a641afc74d74b593f8e8103511fe7f92d9736bf1a8d54d9",
       "install_type": "zip",
       "launch": "INICIAR.bat",
       "requirements": [
@@ -18,10 +18,10 @@
         "Python 3.8 o superior",
         "Cloudflare WARP instalado"
       ],
-      "changelog": "- La app pasa a ser solo en español: se elimina el selector de idioma y la configuración migra a español.\n- Modo desatendido (always_on): el flujo automático ya no se pausa por reconexiones seguidas y reintenta hasta reconectar.\n- Autoarranque al abrir: conecta WARP y abre OpenCode solo; --menu lo desactiva.\n- Al arrancar, el monitor revisa el log reciente por si ya había un corte.\n- Documentación consolidada en español (se quitan README.es.md y README.pt-BR.md).",
+      "changelog": "- Tras cada cambio de IP se envía \"continuar\" a la conversación para probar si la cuota se liberó; si sigue limitada, se gira otra vez.\n- Con always_on ya no hay tope de 10 rotaciones: se sigue girando hasta que el mensaje se confirme enviado.\n- Las configs viejas con hunt_max=10 se migran a hunt_max=0 una sola vez.\n- Si el envío se confirma en la base aunque el run corte por timeout, la retomada cuenta como exitosa y no se duplica el mensaje.",
       "author": "OFICINA-DO-BERG",
-      "size": 368451,
-      "updated_at": "2026-12-17T17:21:33Z"
+      "size": 370661,
+      "updated_at": "2026-12-18T01:34:42Z"
     },
     {
       "id": "opencode-infinite",
