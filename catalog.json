@@ -1,27 +1,28 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-18T03:14:26Z",
+  "updated_at": "2026-12-18T04:36:24Z",
   "items": [
     {
       "id": "codeopenfreedom",
       "name": "CodeOpenFreedom",
-      "description": "Capa de conectividad y reintento para OpenCode CLI: detecta límites de uso, rota la salida de Cloudflare WARP y retoma la conversación con el mismo modelo o con otro modelo gratuito.",
+      "description": "Capa de conectividad y reintento para OpenCode CLI: detecta límites de uso, rota la salida entre Cloudflare WARP, Tor y Psiphon (sin repetir IP) y retoma la conversación con el mismo modelo o con otro modelo gratuito.",
       "icon": "https://raw.githubusercontent.com/lautarojessen59-create/laucraft-catalog/main/icons/codeopenfreedom.png",
       "category": "herramienta",
-      "version": "1.3.1",
-      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/codeopenfreedom-v1.3.1/codeopenfreedom-1.3.1.zip",
-      "sha256": "d6df8865f1568ea29a641afc74d74b593f8e8103511fe7f92d9736bf1a8d54d9",
+      "version": "1.5.0",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/codeopenfreedom-v1.5.0/codeopenfreedom-1.5.0.zip",
+      "sha256": "8b5af7438bff93c28ff7311791d51b4c599063c6219e9e87bc073da2fb418b83",
       "install_type": "zip",
       "launch": "INICIAR.bat",
       "requirements": [
         "Windows 10 u 11",
         "Python 3.8 o superior",
-        "Cloudflare WARP instalado"
+        "Cloudflare WARP (se instala y conecta solo si falta)",
+        "Tor y Psiphon (alternativas automáticas: se buscan, instalan y abren solos si faltan; Psiphon solo en Windows)"
       ],
-      "changelog": "- Tras cada cambio de IP se envía \"continuar\" a la conversación para probar si la cuota se liberó; si sigue limitada, se gira otra vez.\n- Con always_on ya no hay tope de 10 rotaciones: se sigue girando hasta que el mensaje se confirme enviado.\n- Las configs viejas con hunt_max=10 se migran a hunt_max=0 una sola vez.\n- Si el envío se confirma en la base aunque el run corte por timeout, la retomada cuenta como exitosa y no se duplica el mensaje.",
+      "changelog": "- 1.5.0: rota entre Cloudflare WARP, Tor y Psiphon para conseguir más IPs sin repetir: guarda las IP usadas en data/providers/state.json y cada proveedor busca una nueva; si ninguno consigue una nueva, prueba igual la ruta renovada (misma IP) y envía \"continuar\".\n- Tor y Psiphon se buscan instalados y, si faltan, se descargan, instalan y abren solos: Tor Expert Bundle oficial con verificación SHA-256 y extracción segura (SocksPort 19050, HTTPTunnelPort 19051, ControlPort 19052 con SIGNAL NEWNYM) y Psiphon 3 portable en Windows (HTTP local 19060).\n- Ajustes nuevos: route_providers, auto_install_providers, tor_socks_port, tor_http_port, tor_control_port y psiphon_port; el menú, la ayuda y --doctor muestran el estado de Tor/Psiphon y las IPs usadas.\n- 1.4.0: al iniciar, si Cloudflare WARP no está instalado, CodeOpenFreedom lo instala solo (winget o MSI oficial), arranca su servicio, crea el registro, configura el proxy local en el puerto 40000 y conecta. Si ya está instalado, lo deja configurado y conectado.\n- Si Cloudflare renueva el registro pero mantiene la misma IP, la rotación cuenta como conexión renovada y se envía \"continuar\" igual para probar la conversación; antes se tomaba como fallo y no se probaba.\n- 1.3.1: Tras cada cambio de IP se envía \"continuar\" a la conversación para probar si la cuota se liberó; si sigue limitada, se gira otra vez.\n- Con always_on ya no hay tope de 10 rotaciones: se sigue girando hasta que el mensaje se confirme enviado.\n- Las configs viejas con hunt_max=10 se migran a hunt_max=0 una sola vez.\n- Si el envío se confirma en la base aunque el run corte por timeout, la retomada cuenta como exitosa y no se duplica el mensaje.",
       "author": "OFICINA-DO-BERG",
-      "size": 370661,
-      "updated_at": "2026-12-18T01:34:42Z"
+      "size": 401228,
+      "updated_at": "2026-12-18T04:36:24Z"
     },
     {
       "id": "opencode-infinite",
