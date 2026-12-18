@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-18T02:05:57Z",
+  "updated_at": "2026-12-18T02:58:08Z",
   "items": [
     {
       "id": "codeopenfreedom",
@@ -167,19 +167,19 @@
       "description": "Cliente ultraliviano para WhatsApp Web: ventana nativa en Rust con WebView2 que abre en menos de 1 segundo, se oculta en la bandeja con Ctrl+Alt+W y arranca con Windows sin mostrar ninguna ventana.",
       "icon": "https://raw.githubusercontent.com/lautarojessen59-create/laucraft-catalog/main/icons/whatsapp-rust.png",
       "category": "app",
-      "version": "1.0.0",
-      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/whatsapp-rust-v1.0.0/whatsapp-rust-1.0.0.zip",
-      "sha256": "ceb0483357c6f09438f1f02c1eda2851a3686d18209b381e65506883d79bbd0e",
+      "version": "1.0.1",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/whatsapp-rust-v1.0.1/whatsapp-rust-1.0.1.zip",
+      "sha256": "ffb5e4868c225c07d2b0353bb93d94b897584e1b25df8643298c586d5183f1ac",
       "install_type": "zip",
       "launch": "wsprust.exe",
       "requirements": [
         "Windows 10 u 11",
         "Microsoft Edge WebView2 Runtime (incluido en Windows 11)"
       ],
-      "changelog": "- Primera versión publicada.\n- Ventana nativa en Rust con WebView2: pantalla de carga instantánea (~0,2 s) y WhatsApp Web lista en ~0,9 s.\n- Se oculta a la bandeja con Ctrl+Alt+W o con la X y sigue recibiendo mensajes; consume menos RAM oculta.\n- Arranque con Windows en silencio (--autostart), instancia única, sesión persistente y zoom.",
+      "changelog": "- 1.0.1: saca de forma global el mod de tema de ventanas flotantes; la app ignora/limpia WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS antes de crear WebView2, no hereda el puerto de depuración remota y queda siempre con la interfaz original de WhatsApp Web.\n- Primera versión publicada.\n- Ventana nativa en Rust con WebView2: pantalla de carga instantánea (~0,2 s) y WhatsApp Web lista en ~0,9 s.\n- Se oculta a la bandeja con Ctrl+Alt+W o con la X y sigue recibiendo mensajes; consume menos RAM oculta.\n- Arranque con Windows en silencio (--autostart), instancia única, sesión persistente y zoom.",
       "author": "Lautaro",
-      "size": 502338,
-      "updated_at": "2026-12-17T17:43:45Z"
+      "size": 503068,
+      "updated_at": "2026-12-18T02:58:08Z"
     },
     {
       "id": "clipforge",
