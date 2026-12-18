@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-17T22:56:33Z",
+  "updated_at": "2026-12-18T00:10:06Z",
   "items": [
     {
       "id": "codeopenfreedom",
@@ -26,25 +26,24 @@
     {
       "id": "opencode-infinite",
       "name": "OpenCode Infinite",
-      "description": "Interfaz y servicio para OpenCode Desktop que detecta chats cortados por límite de cuota, rota la salida de Cloudflare WARP y reanuda la conversación con un modelo gratuito fijado.",
+      "description": "Plugin para OpenCode Desktop 2.6+ con barra inferior, registro y ajustes que detecta chats cortados por límite de cuota, rota la salida de Cloudflare WARP y reanuda la conversación con un modelo gratuito fijado.",
       "icon": "https://raw.githubusercontent.com/lautarojessen59-create/laucraft-catalog/main/icons/opencode-infinite.png",
       "category": "herramienta",
-      "version": "1.1.0",
-      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/opencode-infinite-v1.1.0/opencode-infinite-1.1.0.zip",
-      "sha256": "e69d2dc386f93531ab779abafb30c2efbb44d4eb08e4fbebef3054fac79de864",
+      "version": "2.0.0",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/opencode-infinite-v2.0.0/opencode-infinite-2.0.0.zip",
+      "sha256": "0ae6245790780178b92aec94de7c45303b02f4e57c875079fc8d24298463745e",
       "install_type": "script",
-      "launch": "install/Apply-Patch.cmd",
+      "launch": "abrir-infinite.cmd",
       "requirements": [
         "Windows 10 u 11",
-        "OpenCode Desktop instalado",
-        "Node.js en el PATH",
+        "OpenCode Desktop 2.6 o superior",
         "Python 3.11 o superior",
-        "Cloudflare WARP"
+        "Cloudflare WARP (para el modo WARP)"
       ],
-      "changelog": "- Nuevo botón Frenar: mientras hay un trabajo en curso, el botón principal pasa a Frenar (rojo) y aparece un ■ en la cabecera del registro.\n- Frenar corta la espera de reintento, detiene los procesos opencode lanzados por el servicio y deja el chat pendiente, no fallido.\n- El reset automático queda en pausa hasta el próximo Reset limit manual. Nueva ruta POST /api/stop.",
+      "changelog": "- 2.0.0: pasa a plugin oficial de OpenCode Desktop 2.6+ (plugin.toml, init.js y app.js); ya no modifica app.asar ni requiere Node.js.\n- Barra inferior nativa con WARP/Tor/Proxy/None, Reset limit/Frenar, Auto-rotate, IP pública, Registro y Ajustes; panel de registro, página de ajustes y seis comandos en la paleta.\n- El servicio Python se instala en %USERPROFILE%\\opencode-infinite y el plugin lo levanta o relanza solo; el instalador migra los ajustes de versiones anteriores.\n- Quita los temas visuales propios: la interfaz usa el tema nativo de OpenCode.\n- 1.1.0: botón Frenar en rojo durante un trabajo, pausa del reset automático y ruta POST /api/stop.\n- 1.0.0: primera versión publicada en Laucraft (instalador, servicio Python en 127.0.0.1:8765 y preload de app.asar).",
       "author": "Lautaro",
-      "size": 195261,
-      "updated_at": "2026-12-13T07:03:11Z",
+      "size": 94045,
+      "updated_at": "2026-12-18T00:10:06Z",
       "scripts": [
         "instalar.cmd"
       ]
