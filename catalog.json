@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-18T02:58:08Z",
+  "updated_at": "2026-12-18T03:14:26Z",
   "items": [
     {
       "id": "codeopenfreedom",
@@ -29,21 +29,21 @@
       "description": "Plugin para OpenCode Desktop 2.6+ con barra inferior, registro y ajustes que detecta chats cortados por límite de cuota, rota la salida de Cloudflare WARP y reanuda la conversación con un modelo gratuito fijado.",
       "icon": "https://raw.githubusercontent.com/lautarojessen59-create/laucraft-catalog/main/icons/opencode-infinite.png",
       "category": "herramienta",
-      "version": "2.0.1",
-      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/opencode-infinite-v2.0.1/opencode-infinite-2.0.1.zip",
-      "sha256": "6ac5b30d4d99d23c34624a6c19eeb6a5368f24115cc5f73c326fe86ecc8540e6",
+      "version": "2.1.0",
+      "download": "https://github.com/lautarojessen59-create/laucraft-catalog/releases/download/opencode-infinite-v2.1.0/opencode-infinite-2.1.0.zip",
+      "sha256": "df9eb2165141d6a56d4f25d2ee7f1aefdb0777fbbea61c73b20a8d683d8b874f",
       "install_type": "script",
       "launch": "abrir-infinite.cmd",
       "requirements": [
         "Windows 10 u 11",
         "OpenCode Desktop 2.6 o superior",
         "Python 3.11 o superior",
-        "Cloudflare WARP (para el modo WARP)"
+        "Cloudflare WARP (se instala y conecta solo si falta)"
       ],
-      "changelog": "- 2.0.1: en cada IP nueva envia directo \"continuar\" a la conversacion (sin probe \"pong\") y gira WARP sin tope hasta confirmar en la base que el mensaje se envio, o hasta Frenar.\n- El envio se verifica en la base local y se reenvia si quedo en el borrador; si el run corta por timeout pero el mensaje ya esta en la conversacion, cuenta como enviado.\n- Migra ajustes viejos: resume_message \"continue\" pasa a \"continuar\" y hunt_max (2 o 10) pasa a 0 una sola vez; Ajustes muestra Sin tope y Todos.\n- 2.0.0: pasa a plugin oficial de OpenCode Desktop 2.6+ (plugin.toml, init.js y app.js); ya no modifica app.asar ni requiere Node.js.\n- Barra inferior nativa con WARP/Tor/Proxy/None, Reset limit/Frenar, Auto-rotate, IP pública, Registro y Ajustes; panel de registro, página de ajustes y seis comandos en la paleta.\n- El servicio Python se instala en %USERPROFILE%\\opencode-infinite y el plugin lo levanta o relanza solo; el instalador migra los ajustes de versiones anteriores.\n- Quita los temas visuales propios: la interfaz usa el tema nativo de OpenCode.\n- 1.1.0: botón Frenar en rojo durante un trabajo, pausa del reset automático y ruta POST /api/stop.\n- 1.0.0: primera versión publicada en Laucraft (instalador, servicio Python en 127.0.0.1:8765 y preload de app.asar).",
+      "changelog": "- 2.1.0: el servicio queda siempre activo: un vigilante (service/watchdog.py) se registra al iniciar Windows, lo lanza el plugin/abrir-infinite y relanza el servicio si se cae; el desinstalador quita el inicio automatico.\n- WARP se instala, arranca, registra y conecta solo si falta (winget o MSI oficial): al instalar, al arrancar el servicio y antes de rotar o conectar.\n- Si Cloudflare mantiene la misma IP tras renovar el registro, igual se prueba la conversacion enviando continuar.\n- 2.0.1: en cada IP nueva envia directo \"continuar\" a la conversacion (sin probe \"pong\") y gira WARP sin tope hasta confirmar en la base que el mensaje se envio, o hasta Frenar.\n- El envio se verifica en la base local y se reenvia si quedo en el borrador; si el run corta por timeout pero el mensaje ya esta en la conversacion, cuenta como enviado.\n- Migra ajustes viejos: resume_message \"continue\" pasa a \"continuar\" y hunt_max (2 o 10) pasa a 0 una sola vez; Ajustes muestra Sin tope y Todos.\n- 2.0.0: pasa a plugin oficial de OpenCode Desktop 2.6+ (plugin.toml, init.js y app.js); ya no modifica app.asar ni requiere Node.js.\n- Barra inferior nativa con WARP/Tor/Proxy/None, Reset limit/Frenar, Auto-rotate, IP pública, Registro y Ajustes; panel de registro, página de ajustes y seis comandos en la paleta.\n- El servicio Python se instala en %USERPROFILE%\\opencode-infinite y el plugin lo levanta o relanza solo; el instalador migra los ajustes de versiones anteriores.\n- Quita los temas visuales propios: la interfaz usa el tema nativo de OpenCode.\n- 1.1.0: botón Frenar en rojo durante un trabajo, pausa del reset automático y ruta POST /api/stop.\n- 1.0.0: primera versión publicada en Laucraft (instalador, servicio Python en 127.0.0.1:8765 y preload de app.asar).",
       "author": "Lautaro",
-      "size": 107955,
-      "updated_at": "2026-12-18T02:05:57Z",
+      "size": 127681,
+      "updated_at": "2026-12-18T03:14:26Z",
       "scripts": [
         "instalar.cmd"
       ]
